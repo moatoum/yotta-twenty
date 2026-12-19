@@ -23,6 +23,7 @@ import { TOMATO_COLOR_TOKENS } from './tomato';
 import { TURQUOISE_COLOR_TOKENS } from './turquoise';
 import { VIOLET_COLOR_TOKENS } from './violet';
 import { YELLOW_COLOR_TOKENS } from './yellow';
+import { YOTTA_COLOR_TOKENS } from './yotta';
 import { token } from '../token';
 
 export const MAIN_COLOR_TOKENS = {
@@ -50,6 +51,7 @@ export const MAIN_COLOR_TOKENS = {
   bronze: BRONZE_COLOR_TOKENS.scale.bronze9,
   gold: GOLD_COLOR_TOKENS.scale.gold9,
   brown: BROWN_COLOR_TOKENS.scale.brown9,
+  yotta: YOTTA_COLOR_TOKENS.scale.yotta9,
   gray: token({
     light: GRAY_COLOR_TOKENS.scale.gray9.light,
     dark: GRAY_COLOR_TOKENS.scale.gray7.dark,

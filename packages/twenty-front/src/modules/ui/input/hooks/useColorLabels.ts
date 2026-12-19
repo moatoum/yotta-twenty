@@ -27,6 +27,7 @@ export const useColorLabels = (): ColorLabels => {
     bronze: t`Bronze`,
     gold: t`Gold`,
     brown: t`Brown`,
+    yotta: t`Yotta`,
     orange: t`Orange`,
     amber: t`Amber`,
     yellow: t`Yellow`,

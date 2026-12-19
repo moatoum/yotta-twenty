@@ -1,6 +1,7 @@
 import { type TAG_COLORS } from '@/constants/TagColors';
 
 export const WORKSPACE_ACCENT_COLORS = [
+  'yotta',
   'blue',
   'iris',
   'violet',

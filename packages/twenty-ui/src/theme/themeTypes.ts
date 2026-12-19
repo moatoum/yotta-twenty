@@ -280,6 +280,7 @@ export type ThemeType = {
       bronze: string;
       gold: string;
       brown: string;
+      yotta: string;
       orange: string;
       amber: string;
       yellow: string;
@@ -312,6 +313,7 @@ export type ThemeType = {
       bronze: string;
       gold: string;
       brown: string;
+      yotta: string;
       orange: string;
       amber: string;
       yellow: string;
@@ -378,6 +380,7 @@ export type ThemeType = {
     bronze: string;
     gold: string;
     brown: string;
+    yotta: string;
     gray: string;
     yellow1: string;
     yellow2: string;
@@ -739,6 +742,18 @@ export type ThemeType = {
     amber10: string;
     amber11: string;
     amber12: string;
+    yotta1: string;
+    yotta2: string;
+    yotta3: string;
+    yotta4: string;
+    yotta5: string;
+    yotta6: string;
+    yotta7: string;
+    yotta8: string;
+    yotta9: string;
+    yotta10: string;
+    yotta11: string;
+    yotta12: string;
     transparent: {
       green1: string;
       green2: string;
@@ -1100,6 +1115,8 @@ export type ThemeType = {
       amber10: string;
       amber11: string;
       amber12: string;
+      yotta3: string;
+      yotta4: string;
     };
   };
 };

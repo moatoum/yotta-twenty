@@ -28,6 +28,7 @@ import { TOMATO_COLOR_TOKENS } from './tomato';
 import { TURQUOISE_COLOR_TOKENS } from './turquoise';
 import { VIOLET_COLOR_TOKENS } from './violet';
 import { YELLOW_COLOR_TOKENS } from './yellow';
+import { YOTTA_COLOR_TOKENS } from './yotta';
 import { MAIN_COLOR_TOKENS } from './mainColors';
 
 export const COLOR_TOKENS = {
@@ -62,6 +63,7 @@ export const COLOR_TOKENS = {
   ...GOLD_COLOR_TOKENS.scale,
   ...BROWN_COLOR_TOKENS.scale,
   ...AMBER_COLOR_TOKENS.scale,
+  ...YOTTA_COLOR_TOKENS.scale,
   transparent: {
     ...GREEN_COLOR_TOKENS.transparent,
     ...TURQUOISE_COLOR_TOKENS.transparent,
@@ -93,5 +95,6 @@ export const COLOR_TOKENS = {
     ...GOLD_COLOR_TOKENS.transparent,
     ...BROWN_COLOR_TOKENS.transparent,
     ...AMBER_COLOR_TOKENS.transparent,
+    ...YOTTA_COLOR_TOKENS.transparent,
   },
 };

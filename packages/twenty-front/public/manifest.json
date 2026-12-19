@@ -1,10 +1,10 @@
 {
-  "short_name": "Twenty",
-  "name": "Twenty",
+  "short_name": "Yotta OS",
+  "name": "Yotta OS",
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff",
+  "theme_color": "#242424",
+  "background_color": "#fcfcfa",
   "icons": [
     {
       "src": "images/icons/pwa/16.png",

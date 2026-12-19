@@ -24,6 +24,7 @@ export const DEFAULT_COLOR_LABELS: ColorLabels = doNotTranslate({
   bronze: 'Bronze',
   gold: 'Gold',
   brown: 'Brown',
+  yotta: 'Yotta',
   orange: 'Orange',
   amber: 'Amber',
   yellow: 'Yellow',

@@ -25,6 +25,7 @@ export type ThemeColor =
   | 'bronze'
   | 'gold'
   | 'brown'
+  | 'yotta'
   | 'gray';
 
 export const MAIN_COLOR_NAMES: [ThemeColor, ...ThemeColor[]] = [
@@ -52,5 +53,6 @@ export const MAIN_COLOR_NAMES: [ThemeColor, ...ThemeColor[]] = [
   'bronze',
   'gold',
   'brown',
+  'yotta',
   'gray',
 ];

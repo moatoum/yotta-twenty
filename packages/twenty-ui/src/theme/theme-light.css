@@ -75,26 +75,26 @@
     --t-side-panel-width: 500px;
     --t-clickable-element-background-transition: background 0.1s ease;
     --t-last-layer-z-index: 2147483647;
-    --t-buttons-secondary-text-color: color(display-p3 0.63 0.69 1);
-    --t-accent-primary: color(display-p3 0.831 0.87 1);
-    --t-accent-secondary: color(display-p3 0.831 0.87 1);
-    --t-accent-tertiary: color(display-p3 0.933 0.948 0.992);
-    --t-accent-quaternary: color(display-p3 0.971 0.977 0.998);
-    --t-accent-accent3570: color(display-p3 0.569 0.639 0.916);
-    --t-accent-accent4060: color(display-p3 0.569 0.639 0.916);
-    --t-accent-accent1: color(display-p3 0.992 0.992 0.996);
-    --t-accent-accent2: color(display-p3 0.971 0.977 0.998);
-    --t-accent-accent3: color(display-p3 0.933 0.948 0.992);
-    --t-accent-accent4: color(display-p3 0.885 0.914 1);
-    --t-accent-accent5: color(display-p3 0.831 0.87 1);
-    --t-accent-accent6: color(display-p3 0.767 0.814 0.995);
-    --t-accent-accent7: color(display-p3 0.685 0.74 0.957);
-    --t-accent-accent8: color(display-p3 0.569 0.639 0.916);
-    --t-accent-accent9: color(display-p3 0.276 0.384 0.837);
-    --t-accent-accent10: color(display-p3 0.234 0.343 0.801);
-    --t-accent-accent11: color(display-p3 0.256 0.354 0.755);
-    --t-accent-accent12: color(display-p3 0.133 0.175 0.348);
-    --t-accent-transparent: #0047f112;
+    --t-buttons-secondary-text-color: #e8928f;
+    --t-accent-primary: #ecc3bf;
+    --t-accent-secondary: #ecc3bf;
+    --t-accent-tertiary: #f6e3e1;
+    --t-accent-quaternary: #fbf2f1;
+    --t-accent-accent3570: #ce7771;
+    --t-accent-accent4060: #ce7771;
+    --t-accent-accent1: #fdf9f8;
+    --t-accent-accent2: #fbf2f1;
+    --t-accent-accent3: #f6e3e1;
+    --t-accent-accent4: #f1d3d0;
+    --t-accent-accent5: #ecc3bf;
+    --t-accent-accent6: #e5b0ab;
+    --t-accent-accent7: #db9791;
+    --t-accent-accent8: #ce7771;
+    --t-accent-accent9: #c25d5d;
+    --t-accent-accent10: #b34f4f;
+    --t-accent-accent11: #9d4242;
+    --t-accent-accent12: #4a2323;
+    --t-accent-transparent: #c25d5d1f;
     --t-background-primary: color(display-p3 1 1 1);
     --t-background-secondary: color(display-p3 0.988 0.988 0.988);
     --t-background-tertiary: color(display-p3 0.945 0.945 0.945);
@@ -182,7 +182,7 @@
     --t-font-weight-regular: 400;
     --t-font-weight-medium: 500;
     --t-font-weight-semi-bold: 600;
-    --t-font-family: Inter, sans-serif;
+    --t-font-family: Manrope, Inter, sans-serif;
     --t-name: light;
     --t-snack-bar-success-color: color(display-p3 0.297 0.637 0.581);
     --t-snack-bar-success-background-color: #00a43319;
@@ -221,6 +221,7 @@
     --t-tag-text-bronze: color(display-p3 0.471 0.373 0.336);
     --t-tag-text-gold: color(display-p3 0.433 0.386 0.305);
     --t-tag-text-brown: color(display-p3 0.485 0.374 0.288);
+    --t-tag-text-yotta: #9d4242;
     --t-tag-text-orange: color(display-p3 0.76 0.34 0);
     --t-tag-text-amber: color(display-p3 0.64 0.4 0);
     --t-tag-text-yellow: color(display-p3 0.6 0.44 0);
@@ -251,6 +252,7 @@
     --t-tag-background-bronze: color(display-p3 0.958 0.932 0.919);
     --t-tag-background-gold: color(display-p3 0.947 0.94 0.909);
     --t-tag-background-brown: color(display-p3 0.959 0.936 0.909);
+    --t-tag-background-yotta: #f6e3e1;
     --t-tag-background-orange: color(display-p3 0.989 0.938 0.85);
     --t-tag-background-amber: color(display-p3 0.994 0.969 0.782);
     --t-tag-background-yellow: color(display-p3 0.997 0.982 0.749);
@@ -300,6 +302,7 @@
     --t-color-bronze: color(display-p3 0.611 0.507 0.455);
     --t-color-gold: color(display-p3 0.579 0.517 0.41);
     --t-color-brown: color(display-p3 0.651 0.505 0.368);
+    --t-color-yotta: #c25d5d;
     --t-color-gray: color(display-p3 0.6 0.6 0.6);
     --t-color-yellow1: color(display-p3 0.992 0.992 0.978);
     --t-color-yellow2: color(display-p3 0.995 0.99 0.922);
@@ -661,6 +664,18 @@
     --t-color-amber10: color(display-p3 0.959 0.741 0.274);
     --t-color-amber11: color(display-p3 0.64 0.4 0);
     --t-color-amber12: color(display-p3 0.294 0.208 0.145);
+    --t-color-yotta1: #fdf9f8;
+    --t-color-yotta2: #fbf2f1;
+    --t-color-yotta3: #f6e3e1;
+    --t-color-yotta4: #f1d3d0;
+    --t-color-yotta5: #ecc3bf;
+    --t-color-yotta6: #e5b0ab;
+    --t-color-yotta7: #db9791;
+    --t-color-yotta8: #ce7771;
+    --t-color-yotta9: #c25d5d;
+    --t-color-yotta10: #b34f4f;
+    --t-color-yotta11: #9d4242;
+    --t-color-yotta12: #4a2323;
     --t-color-transparent-green1: #00c04004;
     --t-color-transparent-green2: #00a32f0b;
     --t-color-transparent-green3: #00a43319;
@@ -1021,6 +1036,8 @@
     --t-color-transparent-amber10: #ffb300e7;
     --t-color-transparent-amber11: #ab6400;
     --t-color-transparent-amber12: #341500dd;
+    --t-color-transparent-yotta3: #c25d5d1f;
+    --t-color-transparent-yotta4: #c25d5d2e;
   }
 
   /* Squircle corners: progressive enhancement for browsers supporting

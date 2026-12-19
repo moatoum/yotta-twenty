@@ -23,5 +23,6 @@ export const TAG_COLORS = [
   'bronze',
   'gold',
   'brown',
+  'yotta',
   'gray',
 ] as const;
