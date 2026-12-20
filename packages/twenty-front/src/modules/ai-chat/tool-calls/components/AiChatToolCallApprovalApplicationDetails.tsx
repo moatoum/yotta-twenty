@@ -234,7 +234,7 @@ export const AiChatToolCallApprovalApplicationDetails = ({
                 startIcon={
                   <IconRosetteDiscountCheck size={theme.icon.size.sm} />
                 }
-              >{t`Reviewed by Twenty`}</Tag>
+              >{t`Reviewed by YottaOS`}</Tag>
             )}
             {hasMcpServers && <Tag color="gray">{t`MCP`}</Tag>}
           </StyledTitleRow>
@@ -315,7 +315,7 @@ export const AiChatToolCallApprovalApplicationDetails = ({
           status="warning"
           layout="compact"
           icon={<IconAlertTriangle aria-hidden="true" />}
-        >{t`This application has not been reviewed by Twenty.`}</InlineBanner>
+        >{t`This application has not been reviewed by YottaOS.`}</InlineBanner>
       )}
 
       {action === 'uninstall' && (

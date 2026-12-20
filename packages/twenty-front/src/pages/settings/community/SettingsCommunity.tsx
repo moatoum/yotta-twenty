@@ -10,12 +10,12 @@ import { SettingsPageLayout } from '@/settings/components/layout/SettingsPageLay
 import { styled } from '@linaria/react';
 import { Section } from 'twenty-ui/components/layout';
 import {
-  IconBrandX,
+  IconMail,
+  IconWorld,
   IconBriefcase,
   IconTransform,
   type IconComponent,
 } from 'twenty-ui/icon';
-import { useIcons } from 'twenty-ui/icon/provider';
 import { SettingsPath } from 'twenty-shared/types';
 import { getSettingsPath } from 'twenty-shared/utils';
 import { MOBILE_VIEWPORT, useTheme, themeCssVariables } from 'twenty-ui/theme';
@@ -54,21 +54,19 @@ export const SettingsCommunity = () => {
   const { t } = useLingui();
   const theme = useTheme();
   const pageLabel = t(SETTINGS_COMMUNITY_PAGE.label);
-  const { getIcon } = useIcons();
-  const IconBrandDiscord = getIcon('IconBrandDiscord');
 
   const socialLinks: SettingsCommunityLink[] = [
     {
-      href: 'https://discord.com/invite/cx5n4Jzs57',
-      Icon: IconBrandDiscord,
+      href: 'https://yotta.cc',
+      Icon: IconWorld,
       iconColor: themeCssVariables.color.blue9,
-      cardTitle: t`Join our Discord`,
+      cardTitle: t`Visit yotta.cc`,
     },
     {
-      href: 'https://x.com/twentycrm',
-      Icon: IconBrandX,
+      href: 'https://yotta.cc/contact',
+      Icon: IconMail,
       iconColor: themeCssVariables.font.color.primary,
-      cardTitle: t`Follow us on X`,
+      cardTitle: t`Contact Yotta`,
     },
   ];
 
@@ -133,10 +131,10 @@ export const SettingsCommunity = () => {
                 COMMUNITY_SECTIONS[SETTINGS_COMMUNITY_SECTION_IDS.PARTNERS]
                   .label,
               )}
-              description={t`Hire a partner to help you implement and customize Twenty.`}
+              description={t`Hire a partner to help you implement and customize YottaOS.`}
             />
             <SettingsCard
-              href="https://twenty.com/partners/list"
+              href="https://yotta.cc/contact"
               Icon={
                 <IconBriefcase
                   size={theme.icon.size.md}
@@ -162,7 +160,7 @@ export const SettingsCommunity = () => {
             <StyledFeaturesContent>
               <SettingsLabContent />
               <SettingsCard
-                href="https://twenty.com/releases"
+                href="https://yotta.cc"
                 Icon={
                   <IconTransform
                     size={theme.icon.size.md}

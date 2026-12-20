@@ -29,7 +29,7 @@ const uninstallApplicationInputSchema = z.strictObject({
   isDestructive: true,
   approval: { template: 'application' },
   description:
-    "Uninstall an application. This removes the objects it created together with all their records, and cannot be undone. It needs the user's approval: when propose_tool_call is available, propose this tool with it rather than calling it. Otherwise only an app that holds no data can be uninstalled here: the user uninstalls the others from Twenty.",
+    "Uninstall an application. This removes the objects it created together with all their records, and cannot be undone. It needs the user's approval: when propose_tool_call is available, propose this tool with it rather than calling it. Otherwise only an app that holds no data can be uninstalled here: the user uninstalls the others from YottaOS.",
 })
 export class UninstallApplicationTool extends BaseTool<
   typeof uninstallApplicationInputSchema
@@ -68,7 +68,7 @@ export class UninstallApplicationTool extends BaseTool<
     if (!application.canBeUninstalled) {
       return {
         success: false,
-        message: `${application.name} is part of Twenty and cannot be uninstalled`,
+        message: `${application.name} is part of YottaOS and cannot be uninstalled`,
       };
     }
 
@@ -98,7 +98,7 @@ export class UninstallApplicationTool extends BaseTool<
 
       return {
         success: false,
-        message: `Uninstalling ${application.name} deletes data, so it is done from Twenty`,
+        message: `Uninstalling ${application.name} deletes data, so it is done from YottaOS`,
         error: `Ask the user to uninstall it ${isDefined(settingsUrl) ? `on its page: ${settingsUrl}` : 'in Settings > Applications'}`,
       };
     }

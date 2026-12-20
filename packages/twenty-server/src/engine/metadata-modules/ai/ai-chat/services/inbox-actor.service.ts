@@ -261,7 +261,7 @@ export class InboxActorService {
     }
     const turnApplicationId = turnStarter?.senderApplicationId ?? null;
     const principal = classifyWorkspaceAuthContext(request);
-    // an OAuth-only client keeps the person's reach, so it may answer what the person can in Twenty
+    // an OAuth-only client keeps the person's reach, so it may answer what the person can in YottaOS
     const isSignedInPersonAnsweringTwentyTurn =
       !isDefined(turnApplicationId) &&
       principal?.kind === 'oauthClient' &&

@@ -31,7 +31,7 @@ const searchMarketplaceInputSchema = z.strictObject({
     .enum(['application', 'mcpServer', 'all'])
     .default('all')
     .describe(
-      'application: Twenty apps (objects, automations, UI). mcpServer: connectors that give the AI tools from an external service. all: both.',
+      'application: YottaOS apps (objects, automations, UI). mcpServer: connectors that give the AI tools from an external service. all: both.',
     ),
 });
 
@@ -42,7 +42,7 @@ const searchMarketplaceInputSchema = z.strictObject({
   icon: 'IconShoppingBag',
   isReadOnly: true,
   description:
-    'Search the Twenty marketplace for apps and MCP servers that Twenty has reviewed. Only reviewed listings are returned. Use it when the user wants a capability the workspace lacks (an integration, enrichment, a connector for the AI), then call it again with a universalIdentifier to read the full listing before proposing install_application.',
+    'Search the YottaOS marketplace for apps and MCP servers that YottaOS has reviewed. Only reviewed listings are returned. Use it when the user wants a capability the workspace lacks (an integration, enrichment, a connector for the AI), then call it again with a universalIdentifier to read the full listing before proposing install_application.',
 })
 export class SearchMarketplaceTool extends BaseTool<
   typeof searchMarketplaceInputSchema
@@ -122,7 +122,7 @@ export class SearchMarketplaceTool extends BaseTool<
         success: false,
         message: 'No reviewed marketplace listing has this identifier',
         error:
-          'Call again without a universalIdentifier to find one. Only apps reviewed by Twenty are available to the AI.',
+          'Call again without a universalIdentifier to find one. Only apps reviewed by YottaOS are available to the AI.',
       };
     }
 

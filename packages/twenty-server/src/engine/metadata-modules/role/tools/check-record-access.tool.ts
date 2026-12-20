@@ -38,7 +38,7 @@ const checkRecordAccessInputSchema = z.strictObject({
   isReadOnly: true,
   category: ToolCategory.ROLE,
   accessPolicy: ROLE_READ_ACCESS_POLICY,
-  description: `Check what one workspace member can do on given records, as Twenty enforces it for that member: their roles, row-level rules, related-record paths, shares and field permissions combined.
+  description: `Check what one workspace member can do on given records, as YottaOS enforces it for that member: their roles, row-level rules, related-record paths, shares and field permissions combined.
 
 Returns the member's roles, the fields hidden or locked for them on the whole object, and for each record whether they can read, update, soft delete and delete it, plus the fields hidden on that record by row-level rules.
 Use it after changing roles or row-level rules to verify the result without logging in as the member. Record access is recomputed in the background after a change: when accessGroupPropagation.isInProgress is true, check again once it is done.`,

@@ -26,7 +26,7 @@ import { FrontComponentMcpAppModuleTokenGuard } from 'src/engine/metadata-module
 import { FrontComponentMcpAppService } from 'src/engine/metadata-modules/front-component/mcp-app/services/front-component-mcp-app.service';
 import { isFrontComponentMcpAppModuleFileName } from 'src/engine/metadata-modules/front-component/mcp-app/utils/is-front-component-mcp-app-module-file-name.util';
 
-// MCP App hosts import these modules from their own sandbox origin, with no Twenty session, so the URL is the credential
+// MCP App hosts import these modules from their own sandbox origin, with no YottaOS session, so the URL is the credential
 @Controller(FRONT_COMPONENT_MCP_APP_MODULES_PATH)
 @UseFilters(
   ApplicationRestApiExceptionFilter,

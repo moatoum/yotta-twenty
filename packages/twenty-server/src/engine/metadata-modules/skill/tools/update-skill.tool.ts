@@ -46,7 +46,7 @@ const updateSkillInputSchema = z.strictObject({
   icon: 'IconBook',
   isDestructive: true,
   description:
-    'Update a skill. Only the provided properties change. Standard skills that ship with Twenty cannot be edited; create a workspace skill instead.',
+    'Update a skill. Only the provided properties change. Standard skills that ship with YottaOS cannot be edited; create a workspace skill instead.',
 })
 export class UpdateSkillTool extends BaseTool<typeof updateSkillInputSchema> {
   readonly inputSchema = updateSkillInputSchema;

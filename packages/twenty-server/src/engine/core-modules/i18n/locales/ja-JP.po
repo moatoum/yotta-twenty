@@ -428,10 +428,10 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "手作業で選定されたオーディエンス"
 
-#. js-lingui-id: TF/ZV2
+#. js-lingui-id: ZviWk5
 #: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "A heads up before your Twenty trial ends"
-msgstr "Twenty トライアルが終了する前のお知らせ"
+msgid "A heads up before your YottaOS trial ends"
+msgstr "YottaOS トライアルが終了する前のお知らせ"
 
 #. js-lingui-id: 6yZjO1
 #: src/engine/core-modules/application/application.exception.ts
@@ -2515,9 +2515,9 @@ msgstr "バウンス日時"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "任意のCRMエクスポートから企業、連絡先、商談を取り込みます。"
 
-#. js-lingui-id: YYQkoU
+#. js-lingui-id: a89QXx
 #: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
-msgid "Bring your team into Twenty."
+msgid "Bring your team into YottaOS."
 msgstr "チームをTwentyに招待します。"
 
 #. js-lingui-id: pYD4lD
@@ -8935,9 +8935,9 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "メッセージチャネルのメッセージ関連付けをメッセージフォルダにリンクする中間テーブル"
 
-#. js-lingui-id: PviVyk
+#. js-lingui-id: I3sMCP
 #: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
-msgid "Join your team on Twenty"
+msgid "Join your team on YottaOS"
 msgstr "Twentyでチームに参加"
 
 #. js-lingui-id: +KEn4d
@@ -11930,9 +11930,9 @@ msgctxt "pageLayoutWidget.title"
 msgid "Participants"
 msgstr "参加者"
 
-#. js-lingui-id: kWRulr
+#. js-lingui-id: /SwLy4
 #: src/engine/core-modules/billing/billing.exception.ts
-msgid "Partner codes only apply to new Twenty customers."
+msgid "Partner codes only apply to new YottaOS customers."
 msgstr "パートナーコードは、新規のTwenty顧客にのみ適用されます。"
 
 #. js-lingui-id: mZg7qC
@@ -14993,10 +14993,10 @@ msgstr "システムフィールドは削除できません"
 msgid "System fields cannot be updated"
 msgstr "システムフィールドは更新できません"
 
-#. js-lingui-id: aK2k19
+#. js-lingui-id: Wkcos6
 #: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
-msgid "System indexes are required for Twenty to work and cannot be deleted."
-msgstr "システムインデックスは Twenty が動作するために必要であり、削除できません。"
+msgid "System indexes are required for YottaOS to work and cannot be deleted."
+msgstr "システムインデックスは YottaOS が動作するために必要であり、削除できません。"
 
 #. js-lingui-id: /ojawH
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-object-metadata-validator.service.ts
@@ -16409,11 +16409,11 @@ msgstr "この API キーにはロールが割り当てられていません。"
 msgid "This app has no pending permissions to approve."
 msgstr "このアプリには、承認待ちの権限はありません。"
 
-#. js-lingui-id: zISk4k
+#. js-lingui-id: A6mmPw
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 #: src/engine/core-modules/application/application.exception.ts
-msgid "This app requires a newer version of the Twenty server. Please upgrade your server or use a compatible app version."
-msgstr "このアプリは Twenty サーバーのより新しいバージョンを必要とします。サーバーをアップグレードするか、互換性のあるアプリのバージョンを使用してください。"
+msgid "This app requires a newer version of the YottaOS server. Please upgrade your server or use a compatible app version."
+msgstr "このアプリは YottaOS サーバーのより新しいバージョンを必要とします。サーバーをアップグレードするか、互換性のあるアプリのバージョンを使用してください。"
 
 #. js-lingui-id: y2nks/
 #: src/engine/core-modules/application/application.exception.ts
@@ -16541,11 +16541,6 @@ msgstr "このキャンペーンのリストはゴミ箱にあります。復元
 msgid "This change would bill more members than the hard seat cap allows."
 msgstr "この変更により、ハードシート上限で許可される数を超えるメンバーに請求されます。"
 
-#. js-lingui-id: ++V0t/
-#: src/engine/core-modules/workflow/services/core-workflow-version-write.service.ts
-msgid "This change would corrupt the workflow, it was not saved"
-msgstr "この変更によりワークフローが破損するため、保存されませんでした"
-
 #. js-lingui-id: ThXjDv
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-inbox-channel-role-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-inbox-channel-role-validator.service.ts
@@ -16662,9 +16657,9 @@ msgstr "このドメインはすでに登録されています。"
 msgid "This domain is already taken."
 msgstr "このドメインはすでに使用されています。"
 
-#. js-lingui-id: IBjn2S
+#. js-lingui-id: vxG/Ce
 #: src/engine/core-modules/public-domain/public-domain.exception.ts
-msgid "This domain is used by Twenty itself and cannot be a public domain."
+msgid "This domain is used by YottaOS itself and cannot be a public domain."
 msgstr "このドメインはTwenty自体で使用されているため、パブリックドメインにすることはできません。"
 
 #. js-lingui-id: Ukfndw
@@ -19212,9 +19207,9 @@ msgstr "Webhook が見つかりません。"
 msgid "Wednesday"
 msgstr "水曜日"
 
-#. js-lingui-id: TVkCrJ
+#. js-lingui-id: pIhjoO
 #: src/engine/core-modules/email-verification/services/email-verification.service.ts
-msgid "Welcome to Twenty: Please Confirm Your Email"
+msgid "Welcome to YottaOS: Please Confirm Your Email"
 msgstr "Twentyへようこそ: メールを確認してください"
 
 #. js-lingui-id: muQJPg
@@ -20456,16 +20451,6 @@ msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "企業アカウントの管理を担当するチームメンバー"
 
-#. js-lingui-id: sOfbGC
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Twenty plan renews soon"
-msgstr "お使いの Twenty プランはまもなく更新されます"
-
-#. js-lingui-id: qW+K5e
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Twenty trial is ending soon"
-msgstr "お使いの Twenty トライアルはまもなく終了します"
-
 #. js-lingui-id: 9xG1k0
 #: src/engine/core-modules/two-factor-authentication/services/two-factor-authentication-backup-code.service.ts
 msgid "Your two-factor authentication changed. Generate backup codes again."
@@ -20490,3 +20475,13 @@ msgstr "ワークスペースが新しいデータモデルで更新されまし
 #: src/engine/workspace-manager/workspace-cleaner/services/cleaner.workspace-service.ts
 msgid "Your workspace is paused — reactivate to keep your data"
 msgstr "ワークスペースは一時停止中です — データを保持するには再開してください"
+
+#. js-lingui-id: RWPYMC
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your YottaOS plan renews soon"
+msgstr "お使いの YottaOS プランはまもなく更新されます"
+
+#. js-lingui-id: PO0zc6
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your YottaOS trial is ending soon"
+msgstr "お使いの YottaOS トライアルはまもなく終了します"

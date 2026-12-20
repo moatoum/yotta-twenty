@@ -135,20 +135,20 @@ export const SETTINGS_COMPOSITE_FIELD_TYPE_CONFIGS = {
     ],
     exampleValues: doNotTranslate([
       {
-        primaryEmail: 'tim@twenty.com',
+        primaryEmail: 'tim@yotta.cc',
         additionalEmails: [
-          'tim@twenty.com',
-          'timapple@twenty.com',
-          'johnappletim@twenty.com',
+          'tim@yotta.cc',
+          'timapple@yotta.cc',
+          'johnappletim@yotta.cc',
         ],
       },
       {
-        primaryEmail: 'jane@twenty.com',
-        additionalEmails: ['jane@twenty.com', 'jane.doe@twenty.com'],
+        primaryEmail: 'jane@yotta.cc',
+        additionalEmails: ['jane@yotta.cc', 'jane.doe@yotta.cc'],
       },
       {
-        primaryEmail: 'john@twenty.com',
-        additionalEmails: ['john.doe@twenty.com'],
+        primaryEmail: 'john@yotta.cc',
+        additionalEmails: ['john.doe@yotta.cc'],
       },
     ]),
     category: 'Basic',
@@ -195,12 +195,12 @@ export const SETTINGS_COMPOSITE_FIELD_TYPE_CONFIGS = {
       {
         primaryLinkUrl: 'twenty.com',
         primaryLinkLabel: '',
-        secondaryLinks: [{ url: 'twenty.com', label: 'Twenty' }],
+        secondaryLinks: [{ url: 'yotta.cc', label: 'YottaOS' }],
       },
       {
-        primaryLinkUrl: 'github.com/twentyhq/twenty',
-        primaryLinkLabel: 'Twenty Repo',
-        secondaryLinks: [{ url: 'twenty.com', label: '' }],
+        primaryLinkUrl: 'github.com/moatoum/yotta-twenty',
+        primaryLinkLabel: 'Yotta website',
+        secondaryLinks: [{ url: 'yotta.cc', label: '' }],
       },
       {
         primaryLinkUrl: 'react.dev',

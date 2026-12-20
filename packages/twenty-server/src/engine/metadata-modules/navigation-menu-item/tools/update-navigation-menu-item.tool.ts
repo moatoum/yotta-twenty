@@ -44,7 +44,7 @@ const updateNavigationMenuItemInputSchema = z.strictObject({
     .boolean()
     .optional()
     .describe(
-      'false hides an item that comes with Twenty or an app, true shows it again (list_navigation_menu_items returns hidden items with isActive: false). Delete your own items instead of hiding them.',
+      'false hides an item that comes with YottaOS or an app, true shows it again (list_navigation_menu_items returns hidden items with isActive: false). Delete your own items instead of hiding them.',
     ),
   visibleItemLimit: z
     .number()

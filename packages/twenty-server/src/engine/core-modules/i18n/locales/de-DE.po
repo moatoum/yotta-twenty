@@ -428,9 +428,9 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "Eine handverlesene Zielgruppe von Personen"
 
-#. js-lingui-id: TF/ZV2
+#. js-lingui-id: ZviWk5
 #: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "A heads up before your Twenty trial ends"
+msgid "A heads up before your YottaOS trial ends"
 msgstr "Ein Hinweis, bevor Ihre Twenty-Testphase endet"
 
 #. js-lingui-id: 6yZjO1
@@ -2515,10 +2515,10 @@ msgstr "Zurückgewiesen am"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "Importieren Sie Ihre Unternehmen, Kontakte und Deals aus einem beliebigen CRM-Export."
 
-#. js-lingui-id: YYQkoU
+#. js-lingui-id: a89QXx
 #: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
-msgid "Bring your team into Twenty."
-msgstr "Holen Sie Ihr Team zu Twenty."
+msgid "Bring your team into YottaOS."
+msgstr "Holen Sie Ihr Team zu YottaOS."
 
 #. js-lingui-id: pYD4lD
 #: src/engine/core-modules/web-push/web-push.exception.ts
@@ -8935,10 +8935,10 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "Join-Tabelle, die Nachrichtenkanal-Nachrichtenassoziationen mit Nachrichtenordnern verknüpft"
 
-#. js-lingui-id: PviVyk
+#. js-lingui-id: I3sMCP
 #: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
-msgid "Join your team on Twenty"
-msgstr "Treten Sie Ihrem Team auf Twenty bei"
+msgid "Join your team on YottaOS"
+msgstr "Treten Sie Ihrem Team auf YottaOS bei"
 
 #. js-lingui-id: +KEn4d
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-call-recording-standard-flat-field-metadata.util.ts
@@ -11930,9 +11930,9 @@ msgctxt "pageLayoutWidget.title"
 msgid "Participants"
 msgstr "Teilnehmer"
 
-#. js-lingui-id: kWRulr
+#. js-lingui-id: /SwLy4
 #: src/engine/core-modules/billing/billing.exception.ts
-msgid "Partner codes only apply to new Twenty customers."
+msgid "Partner codes only apply to new YottaOS customers."
 msgstr "Partnercodes gelten nur für neue Twenty-Kunden."
 
 #. js-lingui-id: mZg7qC
@@ -14993,10 +14993,10 @@ msgstr "Systemfelder können nicht gelöscht werden"
 msgid "System fields cannot be updated"
 msgstr "Systemfelder können nicht aktualisiert werden"
 
-#. js-lingui-id: aK2k19
+#. js-lingui-id: Wkcos6
 #: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
-msgid "System indexes are required for Twenty to work and cannot be deleted."
-msgstr "Systemindizes sind erforderlich, damit Twenty funktioniert, und können nicht gelöscht werden."
+msgid "System indexes are required for YottaOS to work and cannot be deleted."
+msgstr "Systemindizes sind erforderlich, damit YottaOS funktioniert, und können nicht gelöscht werden."
 
 #. js-lingui-id: /ojawH
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-object-metadata-validator.service.ts
@@ -16409,10 +16409,10 @@ msgstr "Diesem API-Schlüssel ist keine Rolle zugewiesen."
 msgid "This app has no pending permissions to approve."
 msgstr "Diese App hat keine ausstehenden Berechtigungen zur Genehmigung."
 
-#. js-lingui-id: zISk4k
+#. js-lingui-id: A6mmPw
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 #: src/engine/core-modules/application/application.exception.ts
-msgid "This app requires a newer version of the Twenty server. Please upgrade your server or use a compatible app version."
+msgid "This app requires a newer version of the YottaOS server. Please upgrade your server or use a compatible app version."
 msgstr "Diese App erfordert eine neuere Version des Twenty-Servers. Bitte aktualisieren Sie Ihren Server oder verwenden Sie eine kompatible App-Version."
 
 #. js-lingui-id: y2nks/
@@ -16541,11 +16541,6 @@ msgstr "Die Liste dieser Kampagne befindet sich im Papierkorb. Stellen Sie sie w
 msgid "This change would bill more members than the hard seat cap allows."
 msgstr "Diese Änderung würde mehr Mitglieder abrechnen, als die feste Sitzplatzobergrenze zulässt."
 
-#. js-lingui-id: ++V0t/
-#: src/engine/core-modules/workflow/services/core-workflow-version-write.service.ts
-msgid "This change would corrupt the workflow, it was not saved"
-msgstr "Diese Änderung würde den Workflow beschädigen und wurde nicht gespeichert"
-
 #. js-lingui-id: ThXjDv
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-inbox-channel-role-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-inbox-channel-role-validator.service.ts
@@ -16662,10 +16657,10 @@ msgstr "Diese Domäne ist bereits registriert."
 msgid "This domain is already taken."
 msgstr "Diese Domäne ist bereits vergeben."
 
-#. js-lingui-id: IBjn2S
+#. js-lingui-id: vxG/Ce
 #: src/engine/core-modules/public-domain/public-domain.exception.ts
-msgid "This domain is used by Twenty itself and cannot be a public domain."
-msgstr "Diese Domain wird von Twenty selbst verwendet und kann keine öffentliche Domain sein."
+msgid "This domain is used by YottaOS itself and cannot be a public domain."
+msgstr "Diese Domain wird von YottaOS selbst verwendet und kann keine öffentliche Domain sein."
 
 #. js-lingui-id: Ukfndw
 #: src/engine/metadata-modules/ai/ai-front-component/ai-front-component.service.ts
@@ -19212,10 +19207,10 @@ msgstr "Webhook nicht gefunden."
 msgid "Wednesday"
 msgstr "Mittwoch"
 
-#. js-lingui-id: TVkCrJ
+#. js-lingui-id: pIhjoO
 #: src/engine/core-modules/email-verification/services/email-verification.service.ts
-msgid "Welcome to Twenty: Please Confirm Your Email"
-msgstr "Willkommen bei Twenty: Bitte bestätigen Sie Ihre E-Mail-Adresse"
+msgid "Welcome to YottaOS: Please Confirm Your Email"
+msgstr "Willkommen bei YottaOS: Bitte bestätigen Sie Ihre E-Mail-Adresse"
 
 #. js-lingui-id: muQJPg
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-call-standard-flat-field-metadata.util.ts
@@ -20456,16 +20451,6 @@ msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "Ihr Teammitglied, das für die Verwaltung des Unternehmenskontos verantwortlich ist"
 
-#. js-lingui-id: sOfbGC
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Twenty plan renews soon"
-msgstr "Ihr Twenty-Tarif wird bald verlängert"
-
-#. js-lingui-id: qW+K5e
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Twenty trial is ending soon"
-msgstr "Ihre Twenty-Testphase endet bald"
-
 #. js-lingui-id: 9xG1k0
 #: src/engine/core-modules/two-factor-authentication/services/two-factor-authentication-backup-code.service.ts
 msgid "Your two-factor authentication changed. Generate backup codes again."
@@ -20490,3 +20475,13 @@ msgstr "Ihr Workspace wurde mit einem neuen Datenmodell aktualisiert. Bitte aktu
 #: src/engine/workspace-manager/workspace-cleaner/services/cleaner.workspace-service.ts
 msgid "Your workspace is paused — reactivate to keep your data"
 msgstr "Ihr Arbeitsbereich ist pausiert – reaktivieren Sie ihn, um Ihre Daten zu behalten"
+
+#. js-lingui-id: RWPYMC
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your YottaOS plan renews soon"
+msgstr "Ihr Twenty-Tarif wird bald verlängert"
+
+#. js-lingui-id: PO0zc6
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your YottaOS trial is ending soon"
+msgstr "Ihre Twenty-Testphase endet bald"

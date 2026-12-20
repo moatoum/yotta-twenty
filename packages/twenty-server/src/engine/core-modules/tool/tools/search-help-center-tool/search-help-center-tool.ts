@@ -14,18 +14,18 @@ import { type ToolOutput } from 'src/engine/core-modules/tool/types/tool-output.
 import { type ToolExecutionContext } from 'src/engine/core-modules/tool/types/tool-execution-context.type';
 import { type Tool } from 'src/engine/core-modules/tool/types/tool.type';
 
-const HELP_CENTER_MCP_URL = 'https://docs.twenty.com/mcp';
+const HELP_CENTER_MCP_URL = 'https://yotta.cc/mcp';
 const HELP_CENTER_MCP_SEARCH_TOOL_NAME = 'search_twenty_documentation';
 const HELP_CENTER_REQUEST_TIMEOUT_MS = 10_000;
 const HELP_CENTER_REQUEST_RETRIES = 2;
 
 const buildSearchFailedMessage = (query: string) =>
-  `Could not search Twenty's documentation for "${query}". Do not guess menus, buttons, options or steps from memory: say you could not confirm them and offer to do the task when your tools can.`;
+  `Could not search YottaOS's documentation for "${query}". Do not guess menus, buttons, options or steps from memory: say you could not confirm them and offer to do the task when your tools can.`;
 
 @Injectable()
 export class SearchHelpCenterTool implements Tool {
   description =
-    "Search Twenty's documentation before saying how to do something in Twenty, where it is or whether it exists. Name only the menus, buttons, options and steps its results show.";
+    "Search YottaOS's documentation before saying how to do something in YottaOS, where it is or whether it exists. Name only the menus, buttons, options and steps its results show.";
   inputSchema = SearchHelpCenterInputZodSchema;
   isReadOnly = true;
   isOpenWorld = true;

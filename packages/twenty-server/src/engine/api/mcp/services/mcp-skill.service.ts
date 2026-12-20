@@ -138,7 +138,7 @@ export class McpSkillService {
     return publishedSkills.filter(isDefined);
   }
 
-  // The extension only accepts lowercase hyphenated names, which skills created in Twenty are not held to
+  // The extension only accepts lowercase hyphenated names, which skills created in YottaOS are not held to
   private async publishSkill({
     flatSkill,
     workspaceId,

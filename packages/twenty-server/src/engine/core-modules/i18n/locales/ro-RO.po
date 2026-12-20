@@ -428,10 +428,10 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "O audiență de persoane selectată manual"
 
-#. js-lingui-id: TF/ZV2
+#. js-lingui-id: ZviWk5
 #: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "A heads up before your Twenty trial ends"
-msgstr "O avertizare înainte ca perioada de probă Twenty să se încheie"
+msgid "A heads up before your YottaOS trial ends"
+msgstr "O avertizare înainte ca perioada de probă YottaOS să se încheie"
 
 #. js-lingui-id: 6yZjO1
 #: src/engine/core-modules/application/application.exception.ts
@@ -2515,10 +2515,10 @@ msgstr "Respins la"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "Adu companiile, contactele și oportunitățile din orice export CRM."
 
-#. js-lingui-id: YYQkoU
+#. js-lingui-id: a89QXx
 #: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
-msgid "Bring your team into Twenty."
-msgstr "Invită-ți echipa în Twenty."
+msgid "Bring your team into YottaOS."
+msgstr "Invită-ți echipa în YottaOS."
 
 #. js-lingui-id: pYD4lD
 #: src/engine/core-modules/web-push/web-push.exception.ts
@@ -8935,10 +8935,10 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "Tabel de legătură care conectează asocierile mesaj–canal la dosarele de mesaje"
 
-#. js-lingui-id: PviVyk
+#. js-lingui-id: I3sMCP
 #: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
-msgid "Join your team on Twenty"
-msgstr "Alăturați-vă echipei pe Twenty"
+msgid "Join your team on YottaOS"
+msgstr "Alăturați-vă echipei pe YottaOS"
 
 #. js-lingui-id: +KEn4d
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-call-recording-standard-flat-field-metadata.util.ts
@@ -11930,10 +11930,10 @@ msgctxt "pageLayoutWidget.title"
 msgid "Participants"
 msgstr "Participanți"
 
-#. js-lingui-id: kWRulr
+#. js-lingui-id: /SwLy4
 #: src/engine/core-modules/billing/billing.exception.ts
-msgid "Partner codes only apply to new Twenty customers."
-msgstr "Codurile de partener se aplică numai clienților noi Twenty."
+msgid "Partner codes only apply to new YottaOS customers."
+msgstr "Codurile de partener se aplică numai clienților noi YottaOS."
 
 #. js-lingui-id: mZg7qC
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-inbox-message-standard-flat-field-metadata.util.ts
@@ -14993,10 +14993,10 @@ msgstr "Câmpurile de sistem nu pot fi șterse"
 msgid "System fields cannot be updated"
 msgstr "Câmpurile de sistem nu pot fi actualizate"
 
-#. js-lingui-id: aK2k19
+#. js-lingui-id: Wkcos6
 #: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
-msgid "System indexes are required for Twenty to work and cannot be deleted."
-msgstr "Indexurile de sistem sunt necesare pentru ca Twenty să funcționeze și nu pot fi șterse."
+msgid "System indexes are required for YottaOS to work and cannot be deleted."
+msgstr "Indexurile de sistem sunt necesare pentru ca YottaOS să funcționeze și nu pot fi șterse."
 
 #. js-lingui-id: /ojawH
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-object-metadata-validator.service.ts
@@ -16409,11 +16409,11 @@ msgstr "Această cheie API nu are niciun rol atribuit."
 msgid "This app has no pending permissions to approve."
 msgstr "Această aplicație nu are permisiuni în așteptare pentru aprobare."
 
-#. js-lingui-id: zISk4k
+#. js-lingui-id: A6mmPw
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 #: src/engine/core-modules/application/application.exception.ts
-msgid "This app requires a newer version of the Twenty server. Please upgrade your server or use a compatible app version."
-msgstr "Această aplicație necesită o versiune mai nouă a serverului Twenty. Vă rugăm să actualizați serverul sau să utilizați o versiune de aplicație compatibilă."
+msgid "This app requires a newer version of the YottaOS server. Please upgrade your server or use a compatible app version."
+msgstr "Această aplicație necesită o versiune mai nouă a serverului YottaOS. Vă rugăm să actualizați serverul sau să utilizați o versiune de aplicație compatibilă."
 
 #. js-lingui-id: y2nks/
 #: src/engine/core-modules/application/application.exception.ts
@@ -16541,11 +16541,6 @@ msgstr "Lista acestei campanii se află în coșul de gunoi. Restaurați-o sau s
 msgid "This change would bill more members than the hard seat cap allows."
 msgstr "Această modificare ar factura mai mulți membri decât permite limita strictă de locuri."
 
-#. js-lingui-id: ++V0t/
-#: src/engine/core-modules/workflow/services/core-workflow-version-write.service.ts
-msgid "This change would corrupt the workflow, it was not saved"
-msgstr "Această modificare ar corupe fluxul de lucru, nu a fost salvată"
-
 #. js-lingui-id: ThXjDv
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-inbox-channel-role-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-inbox-channel-role-validator.service.ts
@@ -16662,10 +16657,10 @@ msgstr "Acest domeniu este deja înregistrat."
 msgid "This domain is already taken."
 msgstr "Acest domeniu este deja luat."
 
-#. js-lingui-id: IBjn2S
+#. js-lingui-id: vxG/Ce
 #: src/engine/core-modules/public-domain/public-domain.exception.ts
-msgid "This domain is used by Twenty itself and cannot be a public domain."
-msgstr "Acest domeniu este utilizat de Twenty și nu poate fi un domeniu public."
+msgid "This domain is used by YottaOS itself and cannot be a public domain."
+msgstr "Acest domeniu este utilizat de YottaOS și nu poate fi un domeniu public."
 
 #. js-lingui-id: Ukfndw
 #: src/engine/metadata-modules/ai/ai-front-component/ai-front-component.service.ts
@@ -19212,10 +19207,10 @@ msgstr "Webhook-ul nu a fost găsit."
 msgid "Wednesday"
 msgstr "miercuri"
 
-#. js-lingui-id: TVkCrJ
+#. js-lingui-id: pIhjoO
 #: src/engine/core-modules/email-verification/services/email-verification.service.ts
-msgid "Welcome to Twenty: Please Confirm Your Email"
-msgstr "Bine ați venit la Twenty: Vă rugăm să confirmați adresa de e-mail"
+msgid "Welcome to YottaOS: Please Confirm Your Email"
+msgstr "Bine ați venit la YottaOS: Vă rugăm să confirmați adresa de e-mail"
 
 #. js-lingui-id: muQJPg
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-call-standard-flat-field-metadata.util.ts
@@ -20456,16 +20451,6 @@ msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "Membrul echipei dumneavoastră responsabil de gestionarea contului companiei"
 
-#. js-lingui-id: sOfbGC
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Twenty plan renews soon"
-msgstr "Abonamentul dvs. Twenty se reînnoiește în curând"
-
-#. js-lingui-id: qW+K5e
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Twenty trial is ending soon"
-msgstr "Perioada de probă Twenty se încheie în curând"
-
 #. js-lingui-id: 9xG1k0
 #: src/engine/core-modules/two-factor-authentication/services/two-factor-authentication-backup-code.service.ts
 msgid "Your two-factor authentication changed. Generate backup codes again."
@@ -20490,3 +20475,13 @@ msgstr "Spațiul dumneavoastră de lucru a fost actualizat cu un nou model de da
 #: src/engine/workspace-manager/workspace-cleaner/services/cleaner.workspace-service.ts
 msgid "Your workspace is paused — reactivate to keep your data"
 msgstr "Spațiul dvs. de lucru este în pauză — reactivați-l pentru a vă păstra datele"
+
+#. js-lingui-id: RWPYMC
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your YottaOS plan renews soon"
+msgstr "Abonamentul dvs. YottaOS se reînnoiește în curând"
+
+#. js-lingui-id: PO0zc6
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your YottaOS trial is ending soon"
+msgstr "Perioada de probă YottaOS se încheie în curând"

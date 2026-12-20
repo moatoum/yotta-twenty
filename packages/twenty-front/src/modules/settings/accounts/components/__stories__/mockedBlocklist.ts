@@ -6,7 +6,7 @@ import { BlocklistScope } from 'twenty-shared/types';
 export const mockedBlocklist: BlocklistItem[] = [
   {
     id: '1',
-    handle: 'test1@twenty.com',
+    handle: 'test1@yotta.cc',
     scope: BlocklistScope.WORKSPACE_MEMBER,
     workspaceMemberId: '1',
     createdAt:
@@ -15,7 +15,7 @@ export const mockedBlocklist: BlocklistItem[] = [
   },
   {
     id: '2',
-    handle: 'test2@twenty.com',
+    handle: 'test2@yotta.cc',
     scope: BlocklistScope.WORKSPACE_MEMBER,
     workspaceMemberId: '1',
     createdAt:
@@ -24,7 +24,7 @@ export const mockedBlocklist: BlocklistItem[] = [
   },
   {
     id: '3',
-    handle: 'test3@twenty.com',
+    handle: 'test3@yotta.cc',
     scope: BlocklistScope.WORKSPACE_MEMBER,
     workspaceMemberId: '1',
     createdAt:
@@ -33,7 +33,7 @@ export const mockedBlocklist: BlocklistItem[] = [
   },
   {
     id: '4',
-    handle: '@twenty.com',
+    handle: '@yotta.cc',
     scope: BlocklistScope.WORKSPACE_MEMBER,
     workspaceMemberId: '1',
     createdAt:

@@ -331,7 +331,7 @@ export class InboxChannelMetadataService {
     });
   }
 
-  // Twenty or the application would bring the channel back on its next sync
+  // YottaOS or the application would bring the channel back on its next sync
   async assertChannelCanBeDeletedOrThrow({
     workspaceId,
     channel,

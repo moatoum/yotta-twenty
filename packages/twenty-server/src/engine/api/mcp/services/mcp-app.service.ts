@@ -60,7 +60,7 @@ export class McpAppService {
           name: 'front-component',
           title: 'Front component',
           description:
-            'A Twenty front component, served as an MCP App for the tools that display it',
+            'A YottaOS front component, served as an MCP App for the tools that display it',
           mimeType: RESOURCE_MIME_TYPE,
         },
       ],
@@ -125,7 +125,7 @@ export class McpAppService {
     };
   }
 
-  // A view can only reach Twenty through a session, so callers that cannot open one get plain tools
+  // A view can only reach YottaOS through a session, so callers that cannot open one get plain tools
   async canDisplayViews(toolContext: ToolContext): Promise<boolean> {
     return (
       canOpenFrontComponentMcpAppSession(toolContext.authContext) &&

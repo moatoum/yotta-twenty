@@ -20,7 +20,7 @@ import { useTheme } from 'twenty-ui/theme';
 import { type ReactNode, useState } from 'react';
 
 const FRONT_COMPONENTS_DOCS_URL =
-  'https://docs.twenty.com/developers/extend/apps/layout/front-components';
+  'https://yotta.cc/developers/extend/apps/layout/front-components';
 
 const shortenId = (id: string) =>
   id.length > 16 ? `${id.slice(0, 8)}…${id.slice(-4)}` : id;

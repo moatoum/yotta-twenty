@@ -428,10 +428,10 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "Özenle seçilmiş bir kişi kitlesi"
 
-#. js-lingui-id: TF/ZV2
+#. js-lingui-id: ZviWk5
 #: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "A heads up before your Twenty trial ends"
-msgstr "Twenty denemeniz bitmeden önce bir bilgilendirme"
+msgid "A heads up before your YottaOS trial ends"
+msgstr "YottaOS denemeniz bitmeden önce bir bilgilendirme"
 
 #. js-lingui-id: 6yZjO1
 #: src/engine/core-modules/application/application.exception.ts
@@ -2515,10 +2515,10 @@ msgstr "Geri dönme tarihi"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "Şirketlerinizi, kişilerinizi ve fırsatlarınızı herhangi bir CRM dışa aktarımından getirin."
 
-#. js-lingui-id: YYQkoU
+#. js-lingui-id: a89QXx
 #: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
-msgid "Bring your team into Twenty."
-msgstr "Ekibinizi Twenty'ye dahil edin."
+msgid "Bring your team into YottaOS."
+msgstr "Ekibinizi YottaOS'ye dahil edin."
 
 #. js-lingui-id: pYD4lD
 #: src/engine/core-modules/web-push/web-push.exception.ts
@@ -8935,10 +8935,10 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "Mesaj kanalı mesaj ilişkilendirmelerini mesaj klasörlerine bağlayan ilişki tablosu"
 
-#. js-lingui-id: PviVyk
+#. js-lingui-id: I3sMCP
 #: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
-msgid "Join your team on Twenty"
-msgstr "Ekibinize Twenty'de katılın"
+msgid "Join your team on YottaOS"
+msgstr "Ekibinize YottaOS'de katılın"
 
 #. js-lingui-id: +KEn4d
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-call-recording-standard-flat-field-metadata.util.ts
@@ -11930,10 +11930,10 @@ msgctxt "pageLayoutWidget.title"
 msgid "Participants"
 msgstr "Katılımcılar"
 
-#. js-lingui-id: kWRulr
+#. js-lingui-id: /SwLy4
 #: src/engine/core-modules/billing/billing.exception.ts
-msgid "Partner codes only apply to new Twenty customers."
-msgstr "İş ortağı kodları yalnızca yeni Twenty müşterileri için geçerlidir."
+msgid "Partner codes only apply to new YottaOS customers."
+msgstr "İş ortağı kodları yalnızca yeni YottaOS müşterileri için geçerlidir."
 
 #. js-lingui-id: mZg7qC
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-inbox-message-standard-flat-field-metadata.util.ts
@@ -14993,10 +14993,10 @@ msgstr "Sistem alanları silinemez"
 msgid "System fields cannot be updated"
 msgstr "Sistem alanları güncellenemez"
 
-#. js-lingui-id: aK2k19
+#. js-lingui-id: Wkcos6
 #: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
-msgid "System indexes are required for Twenty to work and cannot be deleted."
-msgstr "Twenty'nin çalışması için sistem indeksleri gereklidir ve silinemez."
+msgid "System indexes are required for YottaOS to work and cannot be deleted."
+msgstr "YottaOS'nin çalışması için sistem indeksleri gereklidir ve silinemez."
 
 #. js-lingui-id: /ojawH
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-object-metadata-validator.service.ts
@@ -16409,11 +16409,11 @@ msgstr "Bu API anahtarına herhangi bir rol atanmadı."
 msgid "This app has no pending permissions to approve."
 msgstr "Bu uygulamanın onaylanmayı bekleyen izni yok."
 
-#. js-lingui-id: zISk4k
+#. js-lingui-id: A6mmPw
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 #: src/engine/core-modules/application/application.exception.ts
-msgid "This app requires a newer version of the Twenty server. Please upgrade your server or use a compatible app version."
-msgstr "Bu uygulama Twenty sunucusunun daha yeni bir sürümünü gerektirir. Lütfen sunucunuzu yükseltin ya da uyumlu bir uygulama sürümü kullanın."
+msgid "This app requires a newer version of the YottaOS server. Please upgrade your server or use a compatible app version."
+msgstr "Bu uygulama YottaOS sunucusunun daha yeni bir sürümünü gerektirir. Lütfen sunucunuzu yükseltin ya da uyumlu bir uygulama sürümü kullanın."
 
 #. js-lingui-id: y2nks/
 #: src/engine/core-modules/application/application.exception.ts
@@ -16541,11 +16541,6 @@ msgstr "Bu kampanyanın listesi çöp kutusunda. Geri yükleyin veya Kime alanı
 msgid "This change would bill more members than the hard seat cap allows."
 msgstr "Bu değişiklik, sabit koltuk sınırının izin verdiğinden daha fazla üyenin faturalandırılmasına neden olur."
 
-#. js-lingui-id: ++V0t/
-#: src/engine/core-modules/workflow/services/core-workflow-version-write.service.ts
-msgid "This change would corrupt the workflow, it was not saved"
-msgstr "Bu değişiklik iş akışını bozar, bu nedenle kaydedilmedi"
-
 #. js-lingui-id: ThXjDv
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-inbox-channel-role-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-inbox-channel-role-validator.service.ts
@@ -16662,10 +16657,10 @@ msgstr "Bu alan adı zaten kayıtlı."
 msgid "This domain is already taken."
 msgstr "Bu alan adı zaten alınmış."
 
-#. js-lingui-id: IBjn2S
+#. js-lingui-id: vxG/Ce
 #: src/engine/core-modules/public-domain/public-domain.exception.ts
-msgid "This domain is used by Twenty itself and cannot be a public domain."
-msgstr "Bu alan adı Twenty tarafından kullanılır ve herkese açık bir alan adı olamaz."
+msgid "This domain is used by YottaOS itself and cannot be a public domain."
+msgstr "Bu alan adı YottaOS tarafından kullanılır ve herkese açık bir alan adı olamaz."
 
 #. js-lingui-id: Ukfndw
 #: src/engine/metadata-modules/ai/ai-front-component/ai-front-component.service.ts
@@ -19212,10 +19207,10 @@ msgstr "Webhook bulunamadı."
 msgid "Wednesday"
 msgstr "Çarşamba"
 
-#. js-lingui-id: TVkCrJ
+#. js-lingui-id: pIhjoO
 #: src/engine/core-modules/email-verification/services/email-verification.service.ts
-msgid "Welcome to Twenty: Please Confirm Your Email"
-msgstr "Twenty'e Hoş Geldiniz: Lütfen E-postanızı Onaylayın"
+msgid "Welcome to YottaOS: Please Confirm Your Email"
+msgstr "YottaOS'e Hoş Geldiniz: Lütfen E-postanızı Onaylayın"
 
 #. js-lingui-id: muQJPg
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-call-standard-flat-field-metadata.util.ts
@@ -20456,16 +20451,6 @@ msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "Şirket hesabını yönetmekten sorumlu ekip üyeniz"
 
-#. js-lingui-id: sOfbGC
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Twenty plan renews soon"
-msgstr "Twenty planınız yakında yenilenecek"
-
-#. js-lingui-id: qW+K5e
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Twenty trial is ending soon"
-msgstr "Twenty denemeniz yakında sona eriyor"
-
 #. js-lingui-id: 9xG1k0
 #: src/engine/core-modules/two-factor-authentication/services/two-factor-authentication-backup-code.service.ts
 msgid "Your two-factor authentication changed. Generate backup codes again."
@@ -20490,3 +20475,13 @@ msgstr "Çalışma alanınız yeni bir veri modeli ile güncellendi. Lütfen say
 #: src/engine/workspace-manager/workspace-cleaner/services/cleaner.workspace-service.ts
 msgid "Your workspace is paused — reactivate to keep your data"
 msgstr "Çalışma alanınız duraklatıldı — verilerinizi korumak için yeniden etkinleştirin"
+
+#. js-lingui-id: RWPYMC
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your YottaOS plan renews soon"
+msgstr "YottaOS planınız yakında yenilenecek"
+
+#. js-lingui-id: PO0zc6
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your YottaOS trial is ending soon"
+msgstr "YottaOS denemeniz yakında sona eriyor"

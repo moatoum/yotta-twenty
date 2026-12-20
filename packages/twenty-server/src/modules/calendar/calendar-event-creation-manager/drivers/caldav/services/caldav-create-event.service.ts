@@ -73,7 +73,7 @@ export class CalDavCreateEventService implements CalendarEventCreationDriver {
       const uid = uuid();
       const { timeZoneId, vTimezoneBlock } = toICalTimeZone(input.timeZone);
       const calendar = ical({
-        prodId: '//Twenty//Calendar//EN',
+        prodId: '//YottaOS//Calendar//EN',
         timezone: { name: null, generator: () => vTimezoneBlock },
       });
       const start = toCalendarEventTemporalDateTime({

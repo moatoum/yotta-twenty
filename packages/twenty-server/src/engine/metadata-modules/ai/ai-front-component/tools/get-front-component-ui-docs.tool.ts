@@ -41,7 +41,7 @@ const getFrontComponentUiDocsInputSchema = z.strictObject({
   icon: 'IconLayoutGridAdd',
   isReadOnly: true,
   description:
-    'Read the existing Twenty UI guides and API reference before writing a frontend component. Returns imports, composition rules, examples and props. Omit names to list available documentation. Twenty supplies styles and ThemeProvider for previews and saved components.',
+    'Read the existing YottaOS UI guides and API reference before writing a frontend component. Returns imports, composition rules, examples and props. Omit names to list available documentation. YottaOS supplies styles and ThemeProvider for previews and saved components.',
 })
 export class GetFrontComponentUiDocsTool extends FrontComponentBuilderBaseTool<
   typeof getFrontComponentUiDocsInputSchema

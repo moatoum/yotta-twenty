@@ -466,7 +466,7 @@ export const prefillWorkflows = async (
             icon: 'IconVariable',
             type: 'string',
             label: 'url',
-            value: 'https://twenty.com',
+            value: 'https://yotta.cc',
             isLeaf: true,
           },
           domain: {
