@@ -558,6 +558,12 @@ const SettingsUsageUserDetail = lazy(() =>
   })),
 );
 
+const SettingsModules = lazy(() =>
+  import('~/pages/settings/modules/SettingsModules').then((module) => ({
+    default: module.SettingsModules,
+  })),
+);
+
 const SettingsObjects = lazy(() =>
   import('~/pages/settings/data-model/SettingsObjects').then((module) => ({
     default: module.SettingsObjects,
@@ -1037,6 +1043,7 @@ const createSettingsRouteElements = ({
         />
       }
     >
+      <Route path={SettingsPath.Modules} element={<SettingsModules />} />
       <Route
         path={SettingsPath.Objects}
         element={<SettingsObjects />}

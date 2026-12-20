@@ -33,6 +33,7 @@ export enum SettingsPath {
   ObjectFieldTranslations = 'objects/:objectNamePlural/:fieldName/translations',
   NewObject = 'objects/new',
   Layout = 'layout',
+  Modules = 'modules',
   WorkspaceMembersPage = 'members',
   WorkspaceMemberPage = 'members/:workspaceMemberId',
   General = 'general',

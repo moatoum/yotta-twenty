@@ -6304,6 +6304,11 @@ msgstr "Campaign Test Send"
 msgid "Campaign unscheduled and back in your drafts"
 msgstr "Campaign unscheduled and back in your drafts"
 
+#. js-lingui-id: oRJtCM
+#: src/modules/settings/modules/constants/WorkspaceModules.ts
+msgid "Campaigns"
+msgstr "Campaigns"
+
 #. js-lingui-id: AnhtKd
 #: src/modules/settings/roles/role-permissions/field-permissions/utils/getReadOnlyFieldLockedReason.ts
 msgid "Can't be edited"
@@ -6792,6 +6797,11 @@ msgstr "Chart type"
 #: src/modules/side-panel/pages/page-layout/components/SidePanelPageLayoutDashboardWidgetTypeSelect.tsx
 msgid "Charts"
 msgstr "Charts"
+
+#. js-lingui-id: DtwRdm
+#: src/modules/settings/modules/constants/WorkspaceModules.ts
+msgid "Charts and reports built from your records"
+msgstr "Charts and reports built from your records"
 
 #. js-lingui-id: rlwve5
 #: src/modules/inbox/components/InboxThreadActionsDropdown.tsx
@@ -10209,6 +10219,11 @@ msgstr "Dashboard widget"
 msgid "Dashboard widget · Sample data"
 msgstr "Dashboard widget · Sample data"
 
+#. js-lingui-id: w6iIMm
+#: src/modules/settings/modules/constants/WorkspaceModules.ts
+msgid "Dashboards"
+msgstr "Dashboards"
+
 #. js-lingui-id: HKH+W+
 #: src/modules/object-core/agents/components/CoreAgentTriggerTypeList.tsx
 #: src/modules/settings/applications/constants/ApplicationContentSections.ts
@@ -11494,6 +11509,11 @@ msgstr "Discord"
 msgid "Discount"
 msgstr "Discount"
 
+#. js-lingui-id: eNxRkT
+#: src/modules/settings/modules/constants/WorkspaceModules.ts
+msgid "Discover requests and campaign enquiries"
+msgstr "Discover requests and campaign enquiries"
+
 #. js-lingui-id: xt4a74
 #: src/modules/settings/security/components/SettingsSecurityAuthProvidersOptionsList.tsx
 msgid "Discoverable"
@@ -12402,6 +12422,11 @@ msgstr "Email and password are required"
 #: src/modules/activities/emails/editor/components/EmailBodyOptionsMenu.tsx
 msgid "Email body options"
 msgstr "Email body options"
+
+#. js-lingui-id: 2TWCFu
+#: src/modules/settings/modules/constants/WorkspaceModules.ts
+msgid "Email campaigns and the lists they are sent to"
+msgstr "Email campaigns and the lists they are sent to"
 
 #. js-lingui-id: unEEog
 #: src/pages/settings/security/SettingsSecurityApprovedAccessDomain.tsx
@@ -15324,6 +15349,11 @@ msgstr "Folder/Label import"
 msgid "Folders"
 msgstr "Folders"
 
+#. js-lingui-id: ZJQJbm
+#: src/modules/settings/modules/constants/WorkspaceModules.ts
+msgid "Folders and files shared across the workspace"
+msgstr "Folders and files shared across the workspace"
+
 #. js-lingui-id: 2LsdFn
 #: src/pages/settings/developers/components/SettingsDevelopersLogsSection.tsx
 msgid "Follow what happens in your workspace: record changes, app logs, webhook calls, security events and usage."
@@ -17180,6 +17210,11 @@ msgstr "Inactive Object Options"
 msgid "Inactive Skill Options"
 msgstr "Inactive Skill Options"
 
+#. js-lingui-id: lobg2P
+#: src/modules/settings/modules/constants/WorkspaceModules.ts
+msgid "Inbound"
+msgstr "Inbound"
+
 #. js-lingui-id: Gp4Yi6
 #: src/modules/navigation-menu-item/common/constants/NavigationMenuBuiltInSections.ts
 #: src/modules/settings/experience/components/SettingsExperienceNotificationsTab.tsx
@@ -17826,8 +17861,14 @@ msgstr "Invoice amount may vary if you add members or credits between periods"
 
 #. js-lingui-id: F7nA5/
 #: src/modules/settings/billing/constants/SettingsBillingPage.ts
+#: src/modules/settings/modules/constants/WorkspaceModules.ts
 msgid "Invoices"
 msgstr "Invoices"
+
+#. js-lingui-id: jCTkYK
+#: src/modules/settings/modules/constants/WorkspaceModules.ts
+msgid "Invoices, invoice lines and recorded payments"
+msgstr "Invoices, invoice lines and recorded payments"
 
 #. js-lingui-id: CUvG5b
 #: src/modules/ui/input/hooks/useColorLabels.ts
@@ -18855,6 +18896,11 @@ msgstr "Level"
 #: src/modules/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowClassifyQuestionCriteria.tsx
 msgid "Level {0} name"
 msgstr "Level {0} name"
+
+#. js-lingui-id: exYcTF
+#: src/modules/settings/modules/constants/WorkspaceModules.ts
+msgid "Library"
+msgstr "Library"
 
 #. js-lingui-id: NaBPMD
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
@@ -20503,6 +20549,17 @@ msgstr "Models above are limited to the providers your privacy settings allow."
 #: src/pages/settings/admin-panel/SettingsAdminAiProviderDetail.tsx
 msgid "Models for this provider. Toggle to enable or disable."
 msgstr "Models for this provider. Toggle to enable or disable."
+
+#. js-lingui-id: XdArAS
+#: src/modules/settings/modules/constants/SettingsModulesPage.ts
+#: src/pages/settings/modules/SettingsModules.tsx
+msgid "Modules"
+msgstr "Modules"
+
+#. js-lingui-id: peodBo
+#: src/utils/title-utils.ts
+msgid "Modules - Settings"
+msgstr "Modules - Settings"
 
 #. js-lingui-id: hty0d5
 #: src/modules/ai-chat/tool-calls/components/AiChatSchedulingPreferences.tsx
@@ -22885,6 +22942,16 @@ msgstr "Not synced"
 msgid "Note"
 msgstr "Note"
 
+#. js-lingui-id: 1DBGsz
+#: src/modules/settings/modules/constants/WorkspaceModules.ts
+msgid "Notes"
+msgstr "Notes"
+
+#. js-lingui-id: sVhE6y
+#: src/modules/settings/modules/constants/WorkspaceModules.ts
+msgid "Notes attached to companies, people and deals"
+msgstr "Notes attached to companies, people and deals"
+
 #. js-lingui-id: 543eQ7
 #: src/modules/settings/billing/components/SettingsBillingLimitForm.tsx
 msgid "Nothing counted against this scope yet"
@@ -23769,6 +23836,7 @@ msgstr "Operations"
 
 #. js-lingui-id: 4MyDFl
 #: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/modules/settings/modules/constants/WorkspaceModules.ts
 msgid "Opportunities"
 msgstr "Opportunities"
 
@@ -25435,6 +25503,16 @@ msgstr "Property name"
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/BodyInput.tsx
 msgid "Property value"
 msgstr "Property value"
+
+#. js-lingui-id: 6g1gi0
+#: src/modules/settings/modules/constants/WorkspaceModules.ts
+msgid "Proposals"
+msgstr "Proposals"
+
+#. js-lingui-id: 52WfF7
+#: src/modules/settings/modules/constants/WorkspaceModules.ts
+msgid "Proposals, packages, service catalogue and document templates"
+msgstr "Proposals, packages, service catalogue and document templates"
 
 #. js-lingui-id: GVxbU6
 #: src/modules/settings/security/components/sso/SettingsSsoOidcForm.tsx
@@ -31550,6 +31628,11 @@ msgstr "Task title"
 msgid "Task Title"
 msgstr "Task Title"
 
+#. js-lingui-id: GtycJ/
+#: src/modules/settings/modules/constants/WorkspaceModules.ts
+msgid "Tasks"
+msgstr "Tasks"
+
 #. js-lingui-id: KM6m8p
 #: src/modules/settings/members/constants/SettingsMembersPage.ts
 msgid "Team"
@@ -33129,6 +33212,11 @@ msgstr "To"
 msgid "To set up after installing"
 msgstr "To set up after installing"
 
+#. js-lingui-id: W6yMCA
+#: src/modules/settings/modules/constants/WorkspaceModules.ts
+msgid "To-dos assigned to members and linked to records"
+msgstr "To-dos assigned to members and linked to records"
+
 #. js-lingui-id: ecUA8p
 #: src/modules/chat/utils/getChatMessageDayLabel.ts
 #: src/modules/inbox/utils/groupInboxThreadsByDate.ts
@@ -33377,6 +33465,11 @@ msgstr "Total Jobs"
 #: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
 msgid "Track AI consumption across your workspace."
 msgstr "Track AI consumption across your workspace."
+
+#. js-lingui-id: 6wzE1m
+#: src/modules/settings/modules/constants/WorkspaceModules.ts
+msgid "Track deals through your pipeline stages"
+msgstr "Track deals through your pipeline stages"
 
 #. js-lingui-id: LpPRBt
 #: src/modules/getting-started/components/step-preview/GettingStartedDataModelPreview.tsx
@@ -33709,6 +33802,11 @@ msgstr "Turkish"
 #: src/modules/advanced-text-editor/components/TurnIntoBlockDropdown.tsx
 msgid "Turn into"
 msgstr "Turn into"
+
+#. js-lingui-id: IXQS0q
+#: src/pages/settings/modules/SettingsModules.tsx
+msgid "Turn modules on or off for everyone in this workspace. Turning a module off hides it and keeps its records."
+msgstr "Turn modules on or off for everyone in this workspace. Turning a module off hides it and keeps its records."
 
 #. js-lingui-id: rjkNOe
 #: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
@@ -36665,6 +36763,7 @@ msgstr "Working hours start"
 #: src/pages/settings/logic-functions/SettingsLogicFunctionDetail.tsx
 #: src/pages/settings/members/SettingsWorkspaceMember.tsx
 #: src/pages/settings/members/SettingsWorkspaceMembers.tsx
+#: src/pages/settings/modules/SettingsModules.tsx
 #: src/pages/settings/security/SettingsSecurityApprovedAccessDomain.tsx
 #: src/pages/settings/security/SettingsSecuritySsoIdentifyProvider.tsx
 msgid "Workspace"

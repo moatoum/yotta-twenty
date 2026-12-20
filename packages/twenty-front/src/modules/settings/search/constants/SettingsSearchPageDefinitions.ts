@@ -7,6 +7,7 @@ import { SETTINGS_COMMUNITY_PAGE } from '@/settings/community/constants/Settings
 import { SETTINGS_DATA_MODEL_PAGE } from '@/settings/data-model/constants/SettingsDataModelPage';
 import { SETTINGS_DEVELOPERS_PAGE } from '@/settings/developers/constants/SettingsDevelopersPage';
 import { SETTINGS_EXPERIENCE_PAGE } from '@/settings/experience/constants/SettingsExperiencePage';
+import { SETTINGS_MODULES_PAGE } from '@/settings/modules/constants/SettingsModulesPage';
 import { SETTINGS_LAYOUT_PAGE } from '@/settings/layout/constants/SettingsLayoutPage';
 import { SETTINGS_MEMBERS_PAGE } from '@/settings/members/constants/SettingsMembersPage';
 import { SETTINGS_PROFILE_PAGE } from '@/settings/profile/constants/SettingsProfilePage';
@@ -15,6 +16,7 @@ import { SETTINGS_COMMUNICATION_PAGE } from '@/settings/workspace/constants/Sett
 import { SETTINGS_GENERAL_PAGE } from '@/settings/workspace/constants/SettingsGeneralPage';
 
 export const SETTINGS_SEARCH_PAGE_DEFINITIONS: SettingsPageDefinition[] = [
+  SETTINGS_MODULES_PAGE,
   SETTINGS_DATA_MODEL_PAGE,
   SETTINGS_DEVELOPERS_PAGE,
   SETTINGS_EXPERIENCE_PAGE,

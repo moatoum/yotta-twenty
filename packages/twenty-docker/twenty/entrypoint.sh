@@ -30,6 +30,15 @@ setup_and_migrate_db() {
     fi
 
     echo "Successfully migrated DB!"
+
+    # Shipped apps are registered as pre-installed; the backfill covers workspaces created before
+    if yarn command:prod bundled-apps:sync; then
+        if ! yarn command:prod install-pre-installed-apps; then
+            echo "Warning: Failed to install pre-installed apps on some workspaces, but continuing startup..."
+        fi
+    else
+        echo "Warning: Failed to register bundled apps, but continuing startup..."
+    fi
 }
 
 register_background_jobs() {

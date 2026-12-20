@@ -972,9 +972,10 @@ export class ApplicationRegistrationService {
   async upsertBundled({
     version,
     manifest,
+    isPreInstalled,
   }: Pick<
     BundledApplication,
-    'version' | 'manifest'
+    'version' | 'manifest' | 'isPreInstalled'
   >): Promise<ApplicationRegistrationEntity | null> {
     const params: UpsertApplicationRegistrationFromCatalogParams = {
       universalIdentifier: manifest.application.universalIdentifier,
@@ -991,7 +992,10 @@ export class ApplicationRegistrationService {
       );
 
     if (!isDefined(existing)) {
-      return this.createFromCatalog(params, { isListed: true });
+      return this.createFromCatalog(params, {
+        isListed: true,
+        isPreInstalled: isPreInstalled === true,
+      });
     }
 
     if (existing.sourceType !== ApplicationRegistrationSourceType.BUNDLED) {
@@ -1000,6 +1004,12 @@ export class ApplicationRegistrationService {
       );
 
       return null;
+    }
+
+    if (isPreInstalled === true && !existing.isPreInstalled) {
+      await this.applicationRegistrationRepository.update(existing.id, {
+        isPreInstalled: true,
+      });
     }
 
     return this.updateFromCatalog(existing, params);
@@ -1054,7 +1064,10 @@ export class ApplicationRegistrationService {
 
   private async createFromCatalog(
     params: UpsertApplicationRegistrationFromCatalogParams,
-    { isListed }: { isListed: boolean },
+    {
+      isListed,
+      isPreInstalled = false,
+    }: { isListed: boolean; isPreInstalled?: boolean },
   ): Promise<ApplicationRegistrationEntity> {
     const registration = await this.create({
       universalIdentifier: params.universalIdentifier,
@@ -1063,6 +1076,7 @@ export class ApplicationRegistrationService {
       sourcePackage: params.sourcePackage,
       latestAvailableVersion: params.latestAvailableVersion,
       isListed,
+      isPreInstalled,
       manifest: params.manifest,
       ...fromManifestApplicationToDisplayFields(params.manifest.application),
       oAuthClientId: v4(),

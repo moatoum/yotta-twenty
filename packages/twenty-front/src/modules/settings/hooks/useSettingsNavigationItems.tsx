@@ -15,6 +15,7 @@ import { SETTINGS_APP_PREFERENCES_PAGE } from '@/settings/app-preferences/consta
 import { SETTINGS_APPLICATIONS_PAGE } from '@/settings/applications/constants/SettingsApplicationsPage';
 import { SETTINGS_COMMUNITY_PAGE } from '@/settings/community/constants/SettingsCommunityPage';
 import { SETTINGS_LAYOUT_PAGE } from '@/settings/layout/constants/SettingsLayoutPage';
+import { SETTINGS_MODULES_PAGE } from '@/settings/modules/constants/SettingsModulesPage';
 import { SETTINGS_MEMBERS_PAGE } from '@/settings/members/constants/SettingsMembersPage';
 import { SETTINGS_PROFILE_PAGE } from '@/settings/profile/constants/SettingsProfilePage';
 import { permissionFlagMapSelector } from '@/settings/roles/states/permissionFlagMapSelector';
@@ -100,6 +101,12 @@ const useSettingsNavigationItems = (): SettingsNavigationSection[] => {
           path: SETTINGS_GENERAL_PAGE.path,
           Icon: SETTINGS_GENERAL_PAGE.Icon,
           isHidden: !permissionFlagMap[PermissionFlagType.WORKSPACE],
+        },
+        {
+          label: t(SETTINGS_MODULES_PAGE.label),
+          path: SETTINGS_MODULES_PAGE.path,
+          Icon: SETTINGS_MODULES_PAGE.Icon,
+          isHidden: !permissionFlagMap[PermissionFlagType.DATA_MODEL],
         },
         {
           label: t(SETTINGS_DATA_MODEL_PAGE.label),

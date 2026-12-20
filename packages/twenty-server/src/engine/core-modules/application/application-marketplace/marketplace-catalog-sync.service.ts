@@ -37,7 +37,7 @@ export class MarketplaceCatalogSyncService {
     this.logger.log('Marketplace catalog sync completed');
   }
 
-  private async syncBundledApps(): Promise<void> {
+  async syncBundledApps(): Promise<void> {
     for (const bundledApplication of BUNDLED_APPLICATIONS) {
       try {
         await this.applicationRegistrationService.upsertBundled(

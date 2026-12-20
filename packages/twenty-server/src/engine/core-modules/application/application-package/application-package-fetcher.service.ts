@@ -362,6 +362,36 @@ export class ApplicationPackageFetcherService implements OnModuleInit {
     }
 
     const workDir = join(APP_FETCHER_TMPDIR, v4());
+
+    if (isDefined(bundledApplication.packageTarballPath)) {
+      await fs.mkdir(workDir, { recursive: true });
+
+      try {
+        await extractTarballSecurely({
+          tarballPath: bundledApplication.packageTarballPath,
+          targetDir: workDir,
+        });
+
+        const contentDir = await resolvePackageContentDir(workDir);
+
+        return {
+          extractedDir: contentDir,
+          cleanupDir: workDir,
+          manifest: await readJsonFileOrThrow<Manifest>(
+            contentDir,
+            'manifest.json',
+          ),
+          packageJson: await readJsonFileOrThrow<PackageJson>(
+            contentDir,
+            'package.json',
+          ),
+        };
+      } catch (error) {
+        await this.cleanupExtractedDir(workDir);
+        throw error;
+      }
+    }
+
     const packageJson = buildBundledApplicationPackageJson({
       universalIdentifier: appRegistration.universalIdentifier,
       version: bundledApplication.version,

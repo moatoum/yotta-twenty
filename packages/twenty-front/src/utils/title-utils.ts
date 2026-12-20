@@ -8,6 +8,7 @@ enum SettingsPathPrefixes {
   Experience = `${AppBasePath.Settings}/${SettingsPath.Experience}`,
   Profile = `${AppBasePath.Settings}/${SettingsPath.ProfilePage}`,
   Objects = `${AppBasePath.Settings}/${SettingsPath.Objects}`,
+  Modules = `${AppBasePath.Settings}/${SettingsPath.Modules}`,
   Members = `${AppBasePath.Settings}/${SettingsPath.WorkspaceMembersPage}`,
   Developers = `${AppBasePath.Settings}/${SettingsPath.Developers}`,
   LogicFunctions = `${AppBasePath.Settings}/${SettingsPath.LogicFunctions}`,
@@ -50,6 +51,8 @@ export const getPageTitleFromPath = (pathname: string): string => {
       return t`Profile - Settings`;
     case SettingsPathPrefixes.Members:
       return t`Members - Settings`;
+    case SettingsPathPrefixes.Modules:
+      return t`Modules - Settings`;
     case SettingsPathPrefixes.Objects:
       return t`Data model - Settings`;
     case SettingsPathPrefixes.Developers:
