@@ -1,3 +1,4 @@
+import { useYottaMarkUrl } from '@/ui/theme/hooks/useYottaMarkUrl';
 import { ONBOARDING_CONTENT_BLOCK_WIDTH } from '@/onboarding/constants/OnboardingContentBlockWidth';
 import { styled } from '@linaria/react';
 import { useLingui } from '@lingui/react/macro';
@@ -56,7 +57,6 @@ const StyledRightSide = styled(StyledSide)`
 `;
 
 const StyledLogo = styled.div`
-  background-image: url('/images/icons/android/android-launchericon-192-192.png');
   background-size: cover;
   height: ${themeCssVariables.spacing[6]};
   opacity: 0.4;
@@ -74,6 +74,7 @@ export const OnboardingHeader = ({
   isBackDisabled,
   rightComponent,
 }: OnboardingHeaderProps) => {
+  const yottaMarkUrl = useYottaMarkUrl();
   const { t } = useLingui();
 
   return (
@@ -92,7 +93,7 @@ export const OnboardingHeader = ({
         )}
       </StyledLeftSide>
       <StyledCenter>
-        <StyledLogo />
+        <StyledLogo style={{ backgroundImage: `url(${yottaMarkUrl})` }} />
       </StyledCenter>
       <StyledRightSide>{rightComponent}</StyledRightSide>
     </StyledHeader>

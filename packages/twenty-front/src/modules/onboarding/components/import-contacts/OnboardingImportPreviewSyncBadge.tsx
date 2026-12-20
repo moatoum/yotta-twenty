@@ -1,3 +1,4 @@
+import { useYottaMarkUrl } from '@/ui/theme/hooks/useYottaMarkUrl';
 import { styled } from '@linaria/react';
 import { IconArrowRight, IconGoogle, IconMicrosoft } from 'twenty-ui/icon';
 import { themeCssVariables, useTheme } from 'twenty-ui/theme';
@@ -57,6 +58,7 @@ const StyledTwentyLogo = styled.img`
 
 export const OnboardingImportPreviewSyncBadge = () => {
   const theme = useTheme();
+  const yottaMarkUrl = useYottaMarkUrl();
 
   return (
     <StyledBadge>
@@ -69,7 +71,7 @@ export const OnboardingImportPreviewSyncBadge = () => {
           color={themeCssVariables.font.color.tertiary}
         />
       </StyledArrow>
-      <StyledTwentyLogo src="/images/icons/android/android-launchericon-192-192.png" alt="" />
+      <StyledTwentyLogo src={yottaMarkUrl} alt="" />
     </StyledBadge>
   );
 };

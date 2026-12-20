@@ -1,3 +1,4 @@
+import { useYottaMarkUrl } from '@/ui/theme/hooks/useYottaMarkUrl';
 import { styled } from '@linaria/react';
 import { useState } from 'react';
 import { isNonEmptyString } from '@sniptt/guards';
@@ -79,13 +80,14 @@ export const AppConnectionHeader = ({
   const theme = useTheme();
 
   const [hasAppLogoError, setHasAppLogoError] = useState(false);
+  const yottaMarkUrl = useYottaMarkUrl();
 
   const showAppLogoImage = isNonEmptyString(appLogoUrl) && !hasAppLogoError;
 
   return (
     <StyledContainer>
       <StyledAppLogoTile>
-        <StyledAppLogo src={'/images/icons/android/android-launchericon-192-192.png'} alt="" />
+        <StyledAppLogo src={yottaMarkUrl} alt="" />
         {isNonEmptyString(workspaceName) && (
           <StyledWorkspaceLogoContainer>
             <Avatar

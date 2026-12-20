@@ -1,3 +1,4 @@
+import { useYottaMarkUrl } from '@/ui/theme/hooks/useYottaMarkUrl';
 import { styled } from '@linaria/react';
 import { themeCssVariables } from 'twenty-ui/theme';
 
@@ -22,6 +23,8 @@ const StyledLogo = styled.img`
   }
 `;
 
-export const OnboardingPulsingLogo = () => (
-  <StyledLogo src="/images/icons/android/android-launchericon-192-192.png" alt="" />
-);
+export const OnboardingPulsingLogo = () => {
+  const yottaMarkUrl = useYottaMarkUrl();
+
+  return <StyledLogo src={yottaMarkUrl} alt="" />;
+};

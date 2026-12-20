@@ -8,6 +8,7 @@ import { Avatar } from 'twenty-ui/primitives/data-display';
 import { themeCssVariables } from 'twenty-ui/theme';
 import { REACT_APP_SERVER_BASE_URL } from '~/config';
 import { useRedirectToDefaultDomain } from '@/domain-manager/hooks/useRedirectToDefaultDomain';
+import { useYottaMarkUrl } from '@/ui/theme/hooks/useYottaMarkUrl';
 
 type LogoProps = {
   primaryLogo?: string | null;
@@ -60,7 +61,8 @@ export const Logo = ({
   to = AppPath.SignInUp,
 }: LogoProps) => {
   const { redirectToDefaultDomain } = useRedirectToDefaultDomain();
-  const defaultPrimaryLogoUrl = `${window.location.origin}/images/icons/android/android-launchericon-192-192.png`;
+  const yottaMarkUrl = useYottaMarkUrl();
+  const defaultPrimaryLogoUrl = `${window.location.origin}${yottaMarkUrl}`;
 
   const primaryLogoUrl = getImageAbsoluteURI({
     imageUrl: primaryLogo ?? defaultPrimaryLogoUrl,
