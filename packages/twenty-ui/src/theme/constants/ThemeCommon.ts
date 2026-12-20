@@ -76,6 +76,6 @@ export const THEME_COMMON = {
   clickableElementBackgroundTransition: 'background 0.1s ease',
   lastLayerZIndex: 2147483647,
   buttons: {
-    secondaryTextColor: '#e8928f',
+    secondaryTextColor: '#7ab4f8',
   },
 };
