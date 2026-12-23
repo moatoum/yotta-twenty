@@ -23,7 +23,7 @@
     "defaultRoleUniversalIdentifier": "2e39b17f-0b0a-4113-8d8f-dba62f6e115d",
     "aboutDescription": "# My Twenty App\n\nDescribe your app in one or two sentences.\n\n## Features\n\nList the top things your app does, for example:\n\n- Feature one\n- Feature two\n- Feature three\n\n## Getting started\n\nSetup instructions live in [SETUP.md](SETUP.md).\n\n## Publishing\n\nThe `Publish` workflow (`.github/workflows/publish.yml`) publishes to npm with\nprovenance using\n[npm trusted publishing](https://docs.npmjs.com/trusted-publishers).\n\n### One-time setup\n\nOn npmjs.com, register this repository as a trusted publisher for the package.\nSelect `publish.yml` as the workflow.\n\n### Release a version\n\n1. Bump the version in `package.json`.\n2. Push the matching version tag, or run `Publish` manually from the Actions\n   tab:\n\n   ```bash\n   git tag v1.0.0\n   git push origin v1.0.0\n   ```\n\nPublishing with provenance is also how you prove ownership when claiming your\napp in a Twenty marketplace.\n\n## Changelog\n\nNotable changes are documented in [CHANGELOG.md](CHANGELOG.md).\n\n## Learn more\n\n- [Twenty Apps documentation](https://docs.twenty.com/developers/extend/apps/getting-started/quick-start)\n- [Twenty CLI reference](https://docs.twenty.com/developers/extend/apps/operations/cli)\n- [Discord](https://discord.gg/cx5n4Jzs57)\n",
     "yarnLockChecksum": "acc883900184a49a570835db3a408301",
-    "packageJsonChecksum": "4c0615269c8401b128ecf6cf8c547d05",
+    "packageJsonChecksum": "209de699e79ea5b4ac28107b1aacf0b5",
     "requiredServerVersionRange": ">=2.74.0",
     "postInstallLogicFunction": {
       "universalIdentifier": "0fbc0f3c-8c79-4272-bfbb-949992904120",
@@ -3952,6 +3952,55 @@
       ]
     },
     {
+      "universalIdentifier": "1c32b393-27a6-4cdb-a2ae-cbab44457fcf",
+      "name": "invoice-send",
+      "description": "Emails an issued invoice or credit note to the client with the PDF attached.",
+      "timeoutSeconds": 60,
+      "httpRouteTriggerSettings": {
+        "path": "/invoices/send",
+        "httpMethod": "POST",
+        "isAuthRequired": true
+      },
+      "handlerName": "default.config.handler",
+      "sourceHandlerPath": "src/logic-functions/invoice-send.ts",
+      "builtHandlerPath": "src/logic-functions/invoice-send.mjs",
+      "builtHandlerChecksum": "b5ae26d84dc05fe72c88feb2ec5244fb",
+      "sourceFiles": [
+        {
+          "filePath": "src/constants/universal-identifiers.ts",
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
+        },
+        {
+          "filePath": "src/lib/gateway-client.ts",
+          "checksum": "19d95a011ec03f3e069e4e5d2a2c520c"
+        },
+        {
+          "filePath": "src/lib/invoice-snapshot.ts",
+          "checksum": "d9eb97f38d49bf043ce1394557b98488"
+        },
+        {
+          "filePath": "src/lib/money.ts",
+          "checksum": "00e7710ec3f674dc0aa235c538d3c0fa"
+        },
+        {
+          "filePath": "src/lib/proposal-content.ts",
+          "checksum": "ba3b9dc37c74fef7c990de615ac0e5f3"
+        },
+        {
+          "filePath": "src/lib/proposal-snapshot.ts",
+          "checksum": "2f6c15aae8207487bec12661c630da53"
+        },
+        {
+          "filePath": "src/logic-functions/invoice-send.ts",
+          "checksum": "894c3ad4d5de2c862ba0c7067b1bc206"
+        },
+        {
+          "filePath": "tsconfig.json",
+          "checksum": "8d3ba534b75f4ad2c989f966877f5973"
+        }
+      ]
+    },
+    {
       "universalIdentifier": "1eeb4291-0143-46cf-b2eb-405f7ec5f446",
       "name": "proposal-rotate-link",
       "description": "Replaces the deal-room link of a proposal; old links stop working immediately.",
@@ -3968,7 +4017,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/gateway-client.ts",
@@ -4001,7 +4050,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/gateway-client.ts",
@@ -4038,7 +4087,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/gateway-client.ts",
@@ -4083,7 +4132,7 @@
         },
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/gateway-client.ts",
@@ -4144,7 +4193,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/discover-import.ts",
@@ -4185,7 +4234,7 @@
         },
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/gateway-client.ts",
@@ -4238,7 +4287,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/gateway-client.ts",
@@ -4275,7 +4324,7 @@
         },
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/library.ts",
@@ -4301,7 +4350,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/logic-functions/health-check.ts",
@@ -4342,7 +4391,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/ai-tools.ts",
@@ -4375,7 +4424,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/logic-functions/asset-new-version.ts",
@@ -4427,7 +4476,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/ai-tools.ts",
@@ -4460,7 +4509,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/invoice-snapshot.ts",
@@ -4509,7 +4558,7 @@
         },
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/gateway-client.ts",
@@ -4570,7 +4619,7 @@
         },
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/gateway-client.ts",
@@ -4611,7 +4660,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/proposal-content.ts",
@@ -4658,7 +4707,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/ai-tools.ts",
@@ -4691,7 +4740,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/gateway-client.ts",
@@ -4740,7 +4789,7 @@
         },
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/discover-import.ts",
@@ -4772,7 +4821,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/gateway-client.ts",
@@ -4826,7 +4875,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/ai-tools.ts",
@@ -4873,7 +4922,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/ai-tools.ts",
@@ -4906,7 +4955,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/gateway-client.ts",
@@ -4949,7 +4998,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/lib/ai-tools.ts",
@@ -4980,7 +5029,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/front-components/asset-actions.tsx",
@@ -5013,7 +5062,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/front-components/discover-import.tsx",
@@ -5042,7 +5091,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/front-components/asset-actions.tsx",
@@ -5065,17 +5114,17 @@
       "componentName": "InvoiceActions",
       "sourceComponentPath": "src/front-components/invoice-actions.tsx",
       "builtComponentPath": "src/front-components/invoice-actions.mjs",
-      "builtComponentChecksum": "cd21ab2d5ea1db039a5aa9f1e7086c7add784ea648c960983c09caa58a4c5df5",
+      "builtComponentChecksum": "4453d685479836f9a020fda0f7b045908fc6f70440846475050f17766b305e3b",
       "isHeadless": false,
       "usesSdkClient": true,
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/front-components/invoice-actions.tsx",
-          "checksum": "8a23a667fc301004417529a1e7bbe7e8"
+          "checksum": "c2aeae5267f5184edda3db09779884ec"
         },
         {
           "filePath": "src/lib/money.ts",
@@ -5100,7 +5149,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/front-components/proposal-actions.tsx",
@@ -5129,7 +5178,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/front-components/proposal-builder.tsx",
@@ -5158,7 +5207,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/front-components/discover-submission-actions.tsx",
@@ -5181,13 +5230,13 @@
       "componentName": "Home",
       "sourceComponentPath": "src/front-components/home.tsx",
       "builtComponentPath": "src/front-components/home.mjs",
-      "builtComponentChecksum": "db296b06950524004de2ed7392889425f4bc3838d7190a81356de68f475d06cb",
+      "builtComponentChecksum": "030c496c65fcd4981346461fd1dba77684c191675f5fcccf10e07b80d94fbae1",
       "isHeadless": false,
       "usesSdkClient": true,
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/front-components/home.tsx",
@@ -5212,7 +5261,7 @@
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
-          "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+          "checksum": "aca828f5fd8c75661b83b1ddc153714c"
         },
         {
           "filePath": "src/front-components/campaign-enquiry-actions.tsx",
@@ -6803,7 +6852,7 @@
     },
     {
       "filePath": "src/constants/universal-identifiers.ts",
-      "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
+      "checksum": "aca828f5fd8c75661b83b1ddc153714c"
     },
     {
       "filePath": "src/front-components/asset-actions.tsx",
@@ -6827,7 +6876,7 @@
     },
     {
       "filePath": "src/front-components/invoice-actions.tsx",
-      "checksum": "8a23a667fc301004417529a1e7bbe7e8"
+      "checksum": "c2aeae5267f5184edda3db09779884ec"
     },
     {
       "filePath": "src/front-components/library.tsx",
@@ -6960,6 +7009,10 @@
     {
       "filePath": "src/logic-functions/invoice-recalculate.ts",
       "checksum": "e21dd1527fedc0d45b0e34b6f8f10dcc"
+    },
+    {
+      "filePath": "src/logic-functions/invoice-send.ts",
+      "checksum": "894c3ad4d5de2c862ba0c7067b1bc206"
     },
     {
       "filePath": "src/logic-functions/invoice-void.ts",
