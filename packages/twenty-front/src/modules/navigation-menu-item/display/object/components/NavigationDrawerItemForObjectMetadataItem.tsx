@@ -12,7 +12,7 @@ import { lastVisitedViewPerObjectMetadataItemState } from '@/navigation/states/l
 import { ObjectMetadataIcon } from '@/object-metadata/components/ObjectMetadataIcon';
 import { objectMetadataItemsSelector } from '@/object-metadata/states/objectMetadataItemsSelector';
 import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
-import { getObjectColorWithFallback } from '@/object-metadata/utils/getObjectColorWithFallback';
+import { NAVIGATION_MENU_ITEM_NEUTRAL_COLOR } from '@/navigation-menu-item/common/constants/NavigationMenuItemNeutralColor';
 import { getObjectPermissionsForObject } from '@/object-metadata/utils/getObjectPermissionsForObject';
 import { useObjectPermissions } from '@/object-record/hooks/useObjectPermissions';
 import { NavigationDrawerItem } from '@/ui/navigation/navigation-drawer/components/NavigationDrawerItem';
@@ -77,7 +77,7 @@ export const NavigationDrawerItemForObjectMetadataItem = ({
   });
 
   const { getIcon } = useIcons();
-  const objectNavItemColor = getObjectColorWithFallback(objectMetadataItem);
+  const objectNavItemColor = NAVIGATION_MENU_ITEM_NEUTRAL_COLOR;
   const navigate = useNavigate();
 
   const { activeNavigationMenuItemIds, objectMetadataIdForOpenedSection } =

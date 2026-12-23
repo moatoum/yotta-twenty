@@ -1,4 +1,5 @@
 import { navigationMenuItemInsertionPreviewState } from '@/navigation-menu-item/common/states/navigationMenuItemInsertionPreviewState';
+import { NAVIGATION_MENU_ITEM_NEUTRAL_COLOR } from '@/navigation-menu-item/common/constants/NavigationMenuItemNeutralColor';
 import { NavigationMenuItemFolderChevron } from '@/navigation-menu-item/display/folder/components/NavigationMenuItemFolderChevron';
 import { NavigationMenuItemFolderChevronButton } from '@/navigation-menu-item/display/folder/components/NavigationMenuItemFolderChevronButton';
 import { NavigationMenuItemEditable } from '@/navigation-menu-item/edit/components/NavigationMenuItemEditable';
@@ -19,7 +20,6 @@ import { type NavigationMenuItem } from '~/generated-metadata/graphql';
 
 import { isLayoutCustomizationModeEnabledState } from '@/layout-customization/states/isLayoutCustomizationModeEnabledState';
 import { FOLDER_ICON_DEFAULT } from '@/navigation-menu-item/common/constants/FolderIconDefault';
-import { DEFAULT_NAVIGATION_MENU_ITEM_COLOR_FOLDER } from '@/navigation-menu-item/common/constants/NavigationMenuItemDefaultColorFolder';
 import { NAVIGATION_MENU_ITEM_SECTION_DROPPABLE_CONFIG } from '@/navigation-menu-item/common/constants/NavigationMenuItemSectionDroppableConfig';
 import { NavigationSections } from '@/navigation-menu-item/common/constants/NavigationSections';
 import { NavigationDropTargetContext } from '@/navigation-menu-item/common/contexts/NavigationDropTargetContext';
@@ -102,7 +102,6 @@ export const NavigationMenuItemFolderDnd = ({
   folderId,
   folderName,
   folderIconKey,
-  folderColor,
   navigationMenuItems,
   isGroup,
   isEditInPlace,
@@ -185,9 +184,7 @@ export const NavigationMenuItemFolderDnd = ({
     !isForbiddenDropTarget && activeDropTargetId === folderHeaderSlotId;
 
   const FolderIcon = getIcon(folderIconKey ?? FOLDER_ICON_DEFAULT);
-  const iconColor = isDefined(folderColor)
-    ? folderColor
-    : DEFAULT_NAVIGATION_MENU_ITEM_COLOR_FOLDER;
+  const iconColor = NAVIGATION_MENU_ITEM_NEUTRAL_COLOR;
 
   const isSelectedInEditMode = editModeProps?.isSelectedInEditMode ?? false;
   const shouldUseEditModeClick =

@@ -23,8 +23,13 @@
     "defaultRoleUniversalIdentifier": "2e39b17f-0b0a-4113-8d8f-dba62f6e115d",
     "aboutDescription": "# My Twenty App\n\nDescribe your app in one or two sentences.\n\n## Features\n\nList the top things your app does, for example:\n\n- Feature one\n- Feature two\n- Feature three\n\n## Getting started\n\nSetup instructions live in [SETUP.md](SETUP.md).\n\n## Publishing\n\nThe `Publish` workflow (`.github/workflows/publish.yml`) publishes to npm with\nprovenance using\n[npm trusted publishing](https://docs.npmjs.com/trusted-publishers).\n\n### One-time setup\n\nOn npmjs.com, register this repository as a trusted publisher for the package.\nSelect `publish.yml` as the workflow.\n\n### Release a version\n\n1. Bump the version in `package.json`.\n2. Push the matching version tag, or run `Publish` manually from the Actions\n   tab:\n\n   ```bash\n   git tag v1.0.0\n   git push origin v1.0.0\n   ```\n\nPublishing with provenance is also how you prove ownership when claiming your\napp in a Twenty marketplace.\n\n## Changelog\n\nNotable changes are documented in [CHANGELOG.md](CHANGELOG.md).\n\n## Learn more\n\n- [Twenty Apps documentation](https://docs.twenty.com/developers/extend/apps/getting-started/quick-start)\n- [Twenty CLI reference](https://docs.twenty.com/developers/extend/apps/operations/cli)\n- [Discord](https://discord.gg/cx5n4Jzs57)\n",
     "yarnLockChecksum": "acc883900184a49a570835db3a408301",
-    "packageJsonChecksum": "4226ed8c588f1926a1ec74fe56951907",
+    "packageJsonChecksum": "4c0615269c8401b128ecf6cf8c547d05",
     "requiredServerVersionRange": ">=2.74.0",
+    "postInstallLogicFunction": {
+      "universalIdentifier": "0fbc0f3c-8c79-4272-bfbb-949992904120",
+      "shouldRunOnVersionUpgrade": true,
+      "shouldRunSynchronously": false
+    },
     "healthCheckLogicFunction": {
       "universalIdentifier": "97ac3d70-b1a9-4912-aa29-145d6f56d0d8"
     },
@@ -3896,7 +3901,8 @@
         "canDestroyAllRecords": false
       },
       "permissionFlagUniversalIdentifiers": [
-        "dc6931a9-44bd-5164-a983-3db5db837f54"
+        "dc6931a9-44bd-5164-a983-3db5db837f54",
+        "458d1ee5-ba12-5f4e-9d17-6f8c11fcd7fd"
       ],
       "canBeAssignedToUsers": false,
       "canBeAssignedToApiKeys": false
@@ -3919,6 +3925,32 @@
   "mcpServers": [],
   "events": [],
   "logicFunctions": [
+    {
+      "universalIdentifier": "0fbc0f3c-8c79-4272-bfbb-949992904120",
+      "name": "arrange-navigation",
+      "description": "Groups the sidebar by workflow: Sales, Billing, Work, Tools, Setup.",
+      "timeoutSeconds": 60,
+      "shouldRunOnVersionUpgrade": true,
+      "shouldRunSynchronously": false,
+      "handlerName": "default.config.handler",
+      "sourceHandlerPath": "src/logic-functions/arrange-navigation.ts",
+      "builtHandlerPath": "src/logic-functions/arrange-navigation.mjs",
+      "builtHandlerChecksum": "32a4f6ac1e3f769d20785e46a5187cd0",
+      "sourceFiles": [
+        {
+          "filePath": "src/constants/proposals-layout-identifiers.ts",
+          "checksum": "25f3b969e607cfc24e67af097b591bd1"
+        },
+        {
+          "filePath": "src/logic-functions/arrange-navigation.ts",
+          "checksum": "87ce868a09890883835e375cd5ef818f"
+        },
+        {
+          "filePath": "tsconfig.json",
+          "checksum": "8d3ba534b75f4ad2c989f966877f5973"
+        }
+      ]
+    },
     {
       "universalIdentifier": "1eeb4291-0143-46cf-b2eb-405f7ec5f446",
       "name": "proposal-rotate-link",
@@ -4975,7 +5007,7 @@
       "componentName": "DiscoverImport",
       "sourceComponentPath": "src/front-components/discover-import.tsx",
       "builtComponentPath": "src/front-components/discover-import.mjs",
-      "builtComponentChecksum": "cbfc1b1cf358ce6a5e45925b673906b9056131cfb6878532365e82f00cea75e5",
+      "builtComponentChecksum": "0264017a37f6e747cbe43db1e687c113c9dbe285ff0ef827bc74948bec6bf3a0",
       "isHeadless": false,
       "usesSdkClient": true,
       "sourceFiles": [
@@ -4985,7 +5017,7 @@
         },
         {
           "filePath": "src/front-components/discover-import.tsx",
-          "checksum": "610484cdeb88eba0197f2058b1c73df1"
+          "checksum": "4ca0ff03ef6340896f8663d6076b23ad"
         },
         {
           "filePath": "src/lib/discover-import.ts",
@@ -6084,36 +6116,17 @@
   "viewFields": [],
   "navigationMenuItems": [
     {
-      "universalIdentifier": "0ed527c9-d588-465d-958e-1e0a196b5738",
-      "name": "Folders",
-      "icon": "IconFolder",
+      "universalIdentifier": "06fdb6e5-6d4e-4cc1-8581-5a4d0c53052d",
+      "name": "Work",
       "position": 2,
-      "type": "OBJECT",
-      "targetObjectUniversalIdentifier": "f14e908d-5c23-4744-880f-d225e5eef4df",
-      "parentUniversalIdentifier": "1feaaaff-544d-40df-a367-94ab94f231c5"
-    },
-    {
-      "universalIdentifier": "1456802d-b7d6-48a1-91bc-41efe5722ea0",
-      "name": "Setup",
-      "icon": "IconSettings2",
-      "position": 5,
-      "parentUniversalIdentifier": "6c1f0c7e-2a9d-4f3b-9d0e-5b7a8e2c4f10",
-      "type": "FOLDER"
-    },
-    {
-      "universalIdentifier": "1feaaaff-544d-40df-a367-94ab94f231c5",
-      "name": "Library",
-      "icon": "IconFolders",
-      "position": 4,
-      "parentUniversalIdentifier": "6c1f0c7e-2a9d-4f3b-9d0e-5b7a8e2c4f10",
-      "type": "FOLDER"
+      "type": "SECTION"
     },
     {
       "universalIdentifier": "3119e833-d819-4293-ac64-134ff6a3f30e",
       "name": "Proposals",
       "icon": "IconFileText",
-      "position": 0,
-      "parentUniversalIdentifier": "6c1f0c7e-2a9d-4f3b-9d0e-5b7a8e2c4f10",
+      "position": 3,
+      "parentUniversalIdentifier": "20202020-b00e-4b0e-8b0e-c0aba11c000e",
       "type": "OBJECT",
       "targetObjectUniversalIdentifier": "4ce7cc16-24e6-4f39-a260-03a10c972de9"
     },
@@ -6121,25 +6134,25 @@
       "universalIdentifier": "48550a38-8460-4cbd-a553-dddf54111751",
       "name": "Payments",
       "icon": "IconMoneybag",
-      "position": 2,
+      "position": 1,
       "parentUniversalIdentifier": "6c1f0c7e-2a9d-4f3b-9d0e-5b7a8e2c4f10",
       "type": "OBJECT",
       "targetObjectUniversalIdentifier": "c0bd0955-0329-4300-a926-5f7569a7dc39"
     },
     {
       "universalIdentifier": "59cbbca6-9f21-479d-8f67-27d04692718e",
-      "name": "Discover import",
-      "icon": "IconDownload",
-      "position": 0,
+      "name": "Inbound",
+      "icon": "IconInbox",
+      "position": 3,
       "type": "PAGE_LAYOUT",
       "pageLayoutUniversalIdentifier": "d7290aa3-5e6a-487b-82fc-696383c2395e",
-      "parentUniversalIdentifier": "7cb549fc-214c-4421-8049-24a69a1c1a29"
+      "parentUniversalIdentifier": "06fdb6e5-6d4e-4cc1-8581-5a4d0c53052d"
     },
     {
       "universalIdentifier": "5cc41d4d-c59e-4d01-bf27-290f2008e2d8",
       "name": "Invoices",
       "icon": "IconCoins",
-      "position": 1,
+      "position": 0,
       "parentUniversalIdentifier": "6c1f0c7e-2a9d-4f3b-9d0e-5b7a8e2c4f10",
       "type": "OBJECT",
       "targetObjectUniversalIdentifier": "fcee1dc2-1691-465d-bf4a-1177bfc638af"
@@ -6151,48 +6164,28 @@
       "position": 2,
       "type": "OBJECT",
       "targetObjectUniversalIdentifier": "42e8f9eb-b028-49ef-8339-86d1736e027e",
-      "parentUniversalIdentifier": "1456802d-b7d6-48a1-91bc-41efe5722ea0"
+      "parentUniversalIdentifier": "6b3ae665-e037-4e6b-afb4-610f7bea79bf"
     },
     {
-      "universalIdentifier": "6c1f0c7e-2a9d-4f3b-9d0e-5b7a8e2c4f10",
-      "name": "Business",
-      "position": -0.5,
+      "universalIdentifier": "6b3ae665-e037-4e6b-afb4-610f7bea79bf",
+      "name": "Setup",
+      "position": 4,
       "type": "SECTION"
     },
     {
-      "universalIdentifier": "7cb549fc-214c-4421-8049-24a69a1c1a29",
-      "name": "Inbound",
-      "icon": "IconInbox",
-      "position": 3,
-      "parentUniversalIdentifier": "6c1f0c7e-2a9d-4f3b-9d0e-5b7a8e2c4f10",
-      "type": "FOLDER"
-    },
-    {
-      "universalIdentifier": "7fdfca5b-7e97-4b1c-8b2a-3fdec0f74a7f",
-      "name": "Files",
-      "icon": "IconFiles",
+      "universalIdentifier": "6c1f0c7e-2a9d-4f3b-9d0e-5b7a8e2c4f10",
+      "name": "Billing",
       "position": 1,
-      "type": "OBJECT",
-      "targetObjectUniversalIdentifier": "138b5b34-dd81-4303-9e5b-9b23a603340a",
-      "parentUniversalIdentifier": "1feaaaff-544d-40df-a367-94ab94f231c5"
-    },
-    {
-      "universalIdentifier": "855e6595-afce-4980-8e61-456a0d523d5d",
-      "name": "Discover requests",
-      "icon": "IconCompass",
-      "position": 1,
-      "type": "OBJECT",
-      "targetObjectUniversalIdentifier": "a75d820e-58a4-4511-b132-c003ececda32",
-      "parentUniversalIdentifier": "7cb549fc-214c-4421-8049-24a69a1c1a29"
+      "type": "SECTION"
     },
     {
       "universalIdentifier": "86e81ec9-d3eb-4128-9bfe-ff437213a784",
-      "name": "Browse",
-      "icon": "IconLayoutGrid",
-      "position": 0,
+      "name": "Library",
+      "icon": "IconFolders",
+      "position": 2,
       "type": "PAGE_LAYOUT",
       "pageLayoutUniversalIdentifier": "fb00c97d-b536-4be9-9994-499de0ad6c4c",
-      "parentUniversalIdentifier": "1feaaaff-544d-40df-a367-94ab94f231c5"
+      "parentUniversalIdentifier": "06fdb6e5-6d4e-4cc1-8581-5a4d0c53052d"
     },
     {
       "universalIdentifier": "9375a61e-5b60-47ba-92ea-dfef13f4cf0d",
@@ -6201,7 +6194,7 @@
       "position": 0,
       "type": "OBJECT",
       "targetObjectUniversalIdentifier": "316eee8e-1460-4048-adab-7a5c5cf0dc1f",
-      "parentUniversalIdentifier": "1456802d-b7d6-48a1-91bc-41efe5722ea0"
+      "parentUniversalIdentifier": "6b3ae665-e037-4e6b-afb4-610f7bea79bf"
     },
     {
       "universalIdentifier": "9955aa85-a649-44e3-9fea-efede0c4c1b4",
@@ -6210,16 +6203,13 @@
       "position": 1,
       "type": "OBJECT",
       "targetObjectUniversalIdentifier": "41f3947c-6ae0-4d1e-a40b-005f21fc783b",
-      "parentUniversalIdentifier": "1456802d-b7d6-48a1-91bc-41efe5722ea0"
+      "parentUniversalIdentifier": "6b3ae665-e037-4e6b-afb4-610f7bea79bf"
     },
     {
-      "universalIdentifier": "b34efa62-e6b4-427c-aa3c-eb6c0c280e03",
-      "name": "Campaign enquiries",
-      "icon": "IconSpeakerphone",
-      "position": 2,
-      "type": "OBJECT",
-      "targetObjectUniversalIdentifier": "b568c3a7-c481-410b-a1a9-fb4fca36ded4",
-      "parentUniversalIdentifier": "7cb549fc-214c-4421-8049-24a69a1c1a29"
+      "universalIdentifier": "b6ee4ada-7c18-4530-8694-bbd69c1c3ca8",
+      "name": "Tools",
+      "position": 3,
+      "type": "SECTION"
     },
     {
       "universalIdentifier": "ef04f981-f0e4-40e9-98e1-f27c63f79079",
@@ -6808,6 +6798,10 @@
       "checksum": "6f22ccada7c50b521ab7a47294e71ef4"
     },
     {
+      "filePath": "src/constants/proposals-layout-identifiers.ts",
+      "checksum": "25f3b969e607cfc24e67af097b591bd1"
+    },
+    {
       "filePath": "src/constants/universal-identifiers.ts",
       "checksum": "85a0f2969c449f51fa9cbd2ee9ddc6b8"
     },
@@ -6821,7 +6815,7 @@
     },
     {
       "filePath": "src/front-components/discover-import.tsx",
-      "checksum": "610484cdeb88eba0197f2058b1c73df1"
+      "checksum": "4ca0ff03ef6340896f8663d6076b23ad"
     },
     {
       "filePath": "src/front-components/discover-submission-actions.tsx",
@@ -6918,6 +6912,10 @@
     {
       "filePath": "src/logic-functions/ai-unpaid-invoices.ts",
       "checksum": "0ac44a5a24a2064755b178346bbf8136"
+    },
+    {
+      "filePath": "src/logic-functions/arrange-navigation.ts",
+      "checksum": "87ce868a09890883835e375cd5ef818f"
     },
     {
       "filePath": "src/logic-functions/asset-ingest.ts",
