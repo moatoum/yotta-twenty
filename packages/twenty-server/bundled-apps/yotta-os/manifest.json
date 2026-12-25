@@ -23,7 +23,7 @@
     "defaultRoleUniversalIdentifier": "2e39b17f-0b0a-4113-8d8f-dba62f6e115d",
     "aboutDescription": "# My Twenty App\n\nDescribe your app in one or two sentences.\n\n## Features\n\nList the top things your app does, for example:\n\n- Feature one\n- Feature two\n- Feature three\n\n## Getting started\n\nSetup instructions live in [SETUP.md](SETUP.md).\n\n## Publishing\n\nThe `Publish` workflow (`.github/workflows/publish.yml`) publishes to npm with\nprovenance using\n[npm trusted publishing](https://docs.npmjs.com/trusted-publishers).\n\n### One-time setup\n\nOn npmjs.com, register this repository as a trusted publisher for the package.\nSelect `publish.yml` as the workflow.\n\n### Release a version\n\n1. Bump the version in `package.json`.\n2. Push the matching version tag, or run `Publish` manually from the Actions\n   tab:\n\n   ```bash\n   git tag v1.0.0\n   git push origin v1.0.0\n   ```\n\nPublishing with provenance is also how you prove ownership when claiming your\napp in a Twenty marketplace.\n\n## Changelog\n\nNotable changes are documented in [CHANGELOG.md](CHANGELOG.md).\n\n## Learn more\n\n- [Twenty Apps documentation](https://docs.twenty.com/developers/extend/apps/getting-started/quick-start)\n- [Twenty CLI reference](https://docs.twenty.com/developers/extend/apps/operations/cli)\n- [Discord](https://discord.gg/cx5n4Jzs57)\n",
     "yarnLockChecksum": "acc883900184a49a570835db3a408301",
-    "packageJsonChecksum": "209de699e79ea5b4ac28107b1aacf0b5",
+    "packageJsonChecksum": "af51cfb5dbe55964407e3f5c19a33d2a",
     "requiredServerVersionRange": ">=2.74.0",
     "postInstallLogicFunction": {
       "universalIdentifier": "0fbc0f3c-8c79-4272-bfbb-949992904120",
@@ -3964,7 +3964,7 @@
       "handlerName": "default.config.handler",
       "sourceHandlerPath": "src/logic-functions/invoice-send.ts",
       "builtHandlerPath": "src/logic-functions/invoice-send.mjs",
-      "builtHandlerChecksum": "b5ae26d84dc05fe72c88feb2ec5244fb",
+      "builtHandlerChecksum": "967c8bc42056502581e9989460fefa93",
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
@@ -3976,7 +3976,7 @@
         },
         {
           "filePath": "src/lib/invoice-snapshot.ts",
-          "checksum": "d9eb97f38d49bf043ce1394557b98488"
+          "checksum": "233d9704d8157cd2e0f1530e7982d23f"
         },
         {
           "filePath": "src/lib/money.ts",
@@ -4124,7 +4124,7 @@
       "handlerName": "default.config.handler",
       "sourceHandlerPath": "src/logic-functions/invoice-issue.ts",
       "builtHandlerPath": "src/logic-functions/invoice-issue.mjs",
-      "builtHandlerChecksum": "7c6a53fd182224d17f390c50cac3a8c1",
+      "builtHandlerChecksum": "9520d8c0d423b304036a4d362ea8a969",
       "sourceFiles": [
         {
           "filePath": "src/constants/library-universal-identifiers.ts",
@@ -4140,7 +4140,7 @@
         },
         {
           "filePath": "src/lib/invoice-snapshot.ts",
-          "checksum": "d9eb97f38d49bf043ce1394557b98488"
+          "checksum": "233d9704d8157cd2e0f1530e7982d23f"
         },
         {
           "filePath": "src/lib/invoice-state.ts",
@@ -4505,7 +4505,7 @@
       "handlerName": "default.config.handler",
       "sourceHandlerPath": "src/logic-functions/invoice-credit-note.ts",
       "builtHandlerPath": "src/logic-functions/invoice-credit-note.mjs",
-      "builtHandlerChecksum": "c80c3516dca5ca59a9f67cce96798fcb",
+      "builtHandlerChecksum": "b031981a45d1c70e25137aae06d5ab31",
       "sourceFiles": [
         {
           "filePath": "src/constants/universal-identifiers.ts",
@@ -4513,7 +4513,7 @@
         },
         {
           "filePath": "src/lib/invoice-snapshot.ts",
-          "checksum": "d9eb97f38d49bf043ce1394557b98488"
+          "checksum": "233d9704d8157cd2e0f1530e7982d23f"
         },
         {
           "filePath": "src/lib/money.ts",
@@ -4550,7 +4550,7 @@
       "handlerName": "default.config.handler",
       "sourceHandlerPath": "src/logic-functions/invoice-recalculate.ts",
       "builtHandlerPath": "src/logic-functions/invoice-recalculate.mjs",
-      "builtHandlerChecksum": "7309b7f8d45c2b3c97e0bb6305032730",
+      "builtHandlerChecksum": "8a55183e642c0e81f74bc3080377895e",
       "sourceFiles": [
         {
           "filePath": "src/constants/invoices-universal-identifiers.ts",
@@ -4570,7 +4570,7 @@
         },
         {
           "filePath": "src/lib/invoice-snapshot.ts",
-          "checksum": "d9eb97f38d49bf043ce1394557b98488"
+          "checksum": "233d9704d8157cd2e0f1530e7982d23f"
         },
         {
           "filePath": "src/lib/invoice-state.ts",
@@ -6908,7 +6908,7 @@
     },
     {
       "filePath": "src/lib/invoice-snapshot.ts",
-      "checksum": "d9eb97f38d49bf043ce1394557b98488"
+      "checksum": "233d9704d8157cd2e0f1530e7982d23f"
     },
     {
       "filePath": "src/lib/invoice-state.ts",
